@@ -1,4 +1,4 @@
-[ ![Gosu][logo] ][web]
+[![][logo]][web]
 
 * API
   * [[API Summary]]
@@ -19,7 +19,7 @@
   * [[scale]]
   * [[mouse_x]]
   * [[mouse_y]]
-  * [mouse_down?][mouse_down__]
+  * [![mouse_down?]][mouse_down__]
   * [[mouse_press?]]
   * [[mouse_release?]]
   * [[key_down?]]
