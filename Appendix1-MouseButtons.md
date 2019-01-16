@@ -1,4 +1,4 @@
-**APPENDIX-1. マウスボタン定義**
+**Appendix1. マウスボタン定義**
 
 |Name|Descripption|Value|
 |:--|:--|:--|
