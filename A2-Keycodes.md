@@ -1,6 +1,6 @@
 APPENDIX-2. Key Codes 
 
-|Name|Description|Codes|
+|Name|Description|Code|
 |:--|:--|:--|
 |KEY_space|スペース|0x0020|
 |KEY_BackSpace|バックスペース|0xff08|
