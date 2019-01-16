@@ -19,7 +19,7 @@
   * [[scale]]
   * [[mouse_x]]
   * [[mouse_y]]
-  * [mouse_down?](mouse_down@)
+  * [mouse_down?](mouse_down--)
   * [[mouse_press?]]
   * [[mouse_release?]]
   * [[key_down?]]
