@@ -1,8 +1,8 @@
 [![][logo]][web]
 
-* API
+* APIリファレンス
   * [API一覧](API Summary)
-  * APIリファレンス(描画系メソッド)
+  * 描画系メソッド
     * [[draw_line]]
     * [[draw_rect]]
     * [[draw_circle]]
@@ -18,7 +18,7 @@
     * [[translate]]
     * [[rotate]]
     * [[scale]]
-  * APIリファレンス(状態参照系系メソッド)
+  * 状態参照系系メソッド
     * [[mouse_x]]
     * [[mouse_y]]
     * [mouse_down?](mouse_down=)
