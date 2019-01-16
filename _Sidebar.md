@@ -36,9 +36,10 @@
   * [[]]
   * [[]]
   * [[]]
-  * [[]]
-  * [[]]
-  * [[]]
+  * Appendix
+  * [[A1-MouseButton]]
+  * [[A2-Keycodes]]
+  * [[A3-Colors]]
 * Tutorials
   * [[Ruby Tutorial]]
   * [[Ruby Chipmunk Integration]]
