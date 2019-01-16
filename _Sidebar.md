@@ -40,7 +40,7 @@
   * 環境変数
     * [[NYLE_INTERVAL]]
 * 補足資料
-  * [マウスボタン](A1-MouseButton)
+  * [マウスボタン](A1-MouseButtons)
   * [キーコード](A2-Keycodes)
   * [カラー](A3-Colors)
 * チュートリアル

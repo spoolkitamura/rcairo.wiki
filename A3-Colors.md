@@ -1,6 +1,6 @@
 APPENDIX-3. Colors  
 
-|Color|Hex|Symbol|
+|Color|Code|Symbol|
 |:--:|:--|:--|
 |![](https://placehold.it/48x20/FFFFFFFF/?text=+)|#FFFFFFFF|:WHITE|
 |![](https://placehold.it/48x20/FFFFF0FF/?text=+)|#FFFFF0FF|:IVORY|
