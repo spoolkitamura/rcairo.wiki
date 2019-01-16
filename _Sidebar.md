@@ -21,7 +21,7 @@
     * [[draw_image]]
     * [[save_image]]
     * [[pixel]]
-    * [pixel?](pixel=)
+    * [pixel?](pixel-)
     * [[save]]
     * [[translate]]
     * [[rotate]]
@@ -29,14 +29,14 @@
   * 状態参照系系メソッド
     * [[mouse_x]]
     * [[mouse_y]]
-    * [mouse_down?](mouse_down=)
-    * [mouse_press?](mouse_press=)
-    * [mouse_release?](mouse_release=)
-    * [key_down?](key_down=)
-    * [key_press?](key_press=)
-    * [key_release?](key_release=)
-    * [mask_control?](mask_control=)
-    * [mask_shift?](mask_shift=)
+    * [mouse_down?](mouse_down-)
+    * [mouse_press?](mouse_press-)
+    * [mouse_release?](mouse_release-)
+    * [key_down?](key_down-)
+    * [key_press?](key_press-)
+    * [key_release?](key_release-)
+    * [mask_control?](mask_control-)
+    * [mask_shift?](mask_shift-)
     * [[screen_width]]
     * [[screen_height]]
   * その他メソッド
