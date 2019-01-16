@@ -25,7 +25,7 @@ draw_line(x1, y1, x2, y2, {options})
 |引数|説明|有効値|デフォルト値|
 |:--|:--|:--|:--|
 |weight|線の太さ|1以上の整数値|2|
-|color|線の色|#RGBA形式の文字列または色を表すシンボル|:BLACK|
+|color|線の色|#RGBA形式の文字列または <br> 色を表すシンボル|:BLACK|
 |&nbsp;|&nbsp;|[Appendix-3を参照](A3-Colors.md)|&nbsp;|
 |a|線の色のα値|0.0～1.0|1.0|
 |cap|線端の形状|:BUTT &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 通常|:BUTT|
