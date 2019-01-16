@@ -48,9 +48,9 @@
   * 環境変数
     * [[NYLE_INTERVAL]]
 * 補足資料(Appendix)
-  * [マウスボタン](Appendix1-MouseButtons)
-  * [キーコード](Appendix2-Keycodes)
-  * [カラー](Appendix3-Colors)
+  * [マウスボタン定義](Appendix1-MouseButtons)
+  * [キー定義](Appendix2-Keycodes)
+  * [カラー定義](Appendix3-Colors)
 * チュートリアル
   * [[Ruby Tutorial]]
   * [[Ruby Chipmunk Integration]]

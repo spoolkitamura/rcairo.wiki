@@ -1,4 +1,4 @@
-APPENDIX-3. Colors  
+**APPENDIX3. カラー定義**
 
 |Color|Code|Symbol|
 |:--:|:--|:--|

@@ -1,4 +1,4 @@
-APPENDIX-2. Key Codes 
+**APPENDIX2. キー定義**
 
 |Name|Description|Code|
 |:--|:--|:--|
