@@ -1,7 +1,7 @@
 [ ![Gosu][logo] ][web]
 
 * Getting Started
-  * [[API_Summary]]
+  * [[API Summary]]
   * [[Getting Started on Windows]]
   * [[Getting Started on Linux]]
   * [[Getting Started on Raspbian (Raspberry Pi)]]
