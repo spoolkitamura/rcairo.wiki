@@ -1,4 +1,4 @@
-[![][logo]][web]
+[![][logo]](.)
 
 * APIリファレンス
   * [API一覧](API-Summary)
@@ -48,6 +48,10 @@
   * [[Ruby Chipmunk Integration]]
   * [[C++ Tutorial]]
   * [[Basic Concepts]]
+* Tips
+  * [RDoc][rdoc]
+
+
 * In-Depth Documentation
   * [RDoc][rdoc]
   * [C++ Documentation][doxygen]
