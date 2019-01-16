@@ -39,16 +39,16 @@
     * [[Nyle::Screen]]
   * 環境変数
     * [[NYLE_INTERVAL]]
-* Appendix
-  * [[A1 MouseButton]]
-  * [[A2 Keycodes]]
-  * [[A3 Colors]]
-* Tutorials
+* 付記
+  * [マウスボタン](A1 MouseButton)
+  * [キーコード(A2 Keycodes)
+  * [カラー](Colors)
+* チュートリアル
   * [[Ruby Tutorial]]
   * [[Ruby Chipmunk Integration]]
   * [[C++ Tutorial]]
   * [[Basic Concepts]]
-* Tips
+* ヒント集
   * [RDoc][rdoc]
 
 
