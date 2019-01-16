@@ -1,7 +1,7 @@
 [![][logo]][web]
 
 * APIリファレンス
-  * [API一覧](API Summary)
+  * [API](API Summary)
   * 描画系メソッド
     * [[draw_line]]
     * [[draw_rect]]
