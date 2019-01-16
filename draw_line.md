@@ -38,7 +38,7 @@ draw_line(x1, y1, x2, y2, {options})
 
 ~~~ruby
 # 座標(10, 10)と座標(110, 110)の間に、黒い直線を描きます
-Nyle.draw_line(10, 10, 110, 110)
+**Nyle.draw_line(10, 10, 110, 110)**
 ~~~
 &nbsp;
 
