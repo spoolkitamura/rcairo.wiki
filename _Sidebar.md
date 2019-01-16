@@ -39,7 +39,7 @@
     * [[Nyle::Screen]]
   * 環境変数
     * [[NYLE_INTERVAL]]
-* 付記
+* 補足資料
   * [マウスボタン](A1-MouseButton)
   * [キーコード](A2-Keycodes)
   * [カラー](A3-Colors)
