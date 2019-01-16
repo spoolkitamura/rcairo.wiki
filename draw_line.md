@@ -20,7 +20,7 @@ draw_line(x1, y1, x2, y2, {options})
 
 &nbsp;
 
-オプション(options)
+オプション({options})
 
 |引数|説明|有効値|デフォルト値|
 |:--|:--|:--|:--|
