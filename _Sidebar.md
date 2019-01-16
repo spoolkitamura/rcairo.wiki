@@ -41,7 +41,7 @@
     * [[NYLE_INTERVAL]]
 * 付記
   * [マウスボタン](A1-MouseButton)
-  * [キーコード(A2-Keycodes)
+  * [キーコード](A2-Keycodes)
   * [カラー](A3-Colors)
 * チュートリアル
   * [[Ruby Tutorial]]
