@@ -62,7 +62,7 @@ Nyle.draw_line(40, 10, 140, 140, {color: :BLUE})
 
 ~~~ruby
 Nyle.draw_line(50, 10, 150, 150, {color: :RED, weight: 3})
+&nbsp;&nbsp;&nbsp; 座標(50, 10)と座標(150, 150)の間に、太さ「3」の赤い直線を描きます。  
 ~~~
-&nbsp;&nbsp;&nbsp; 座標(50, 10)と座標(150, 150)の間に太さ「3」の赤い直線を描きます。  
 &nbsp;
 
