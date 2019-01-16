@@ -19,6 +19,7 @@
 |14|Nyle.rotate|座標系の回転||
 |15|Nyle.scale|座標系の拡大/縮小||
 
+---
 
 2. Nyleモジュール内の状態参照系メソッド  
 
@@ -37,6 +38,7 @@
 |11|Nyle.screen_width|表示中のスクリーンの幅を取得||
 |12|Nyle.screen_height|表示中のスクリーンの高さを取得||
 
+---
 
 3. Nyleモジュール内のその他メソッド  
 
@@ -45,6 +47,7 @@
 |1|Nyle.cr|CairoContextの取得||
 |2|Nyle.quit|プログラムの終了||
 
+---
 
 4. Nyleモジュール内のクラス  
 
@@ -53,6 +56,7 @@
 |1|Nyle::Frame|フレームクラス|Nyle::Screen制御用|
 |2|Nyle::Screen|スクリーンクラス||
 
+---
 
 5. Nyleモジュールから参照する環境変数  
 
