@@ -31,15 +31,18 @@
     * [mask_shift?](mask_shift=)
     * [[screen_width]]
     * [[screen_height]]
-  * [[]]
-  * [[]]
-  * [[]]
-  * [[]]
-  * [[]]
+  * その他メソッド
+    * [[cr]]
+    * [[quit]]
+  * クラス
+    * [[Nyle::Frame]]
+    * [[Nyle::Screen]]
+  * 環境変数
+    * [[NYLE_INTERVAL]]
   * Appendix
-  * [[A1-MouseButton]]
-  * [[A2-Keycodes]]
-  * [[A3-Colors]]
+    * [[A1-MouseButton]]
+    * [[A2-Keycodes]]
+    * [[A3-Colors]]
 * Tutorials
   * [[Ruby Tutorial]]
   * [[Ruby Chipmunk Integration]]
