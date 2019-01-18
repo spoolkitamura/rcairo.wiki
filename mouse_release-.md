@@ -13,7 +13,7 @@ mouse_release?(button)
 
 |名前|説明|
 |:--|:--|
-|button|MOUSE_L &nbsp;&nbsp; 左ボタン<br>MOUSE_M &nbsp;&nbsp; 中ボタン<br>MOUSE_R &nbsp;&nbsp; 右ボタン<br>[(Appendix1を参照)](Appendix1-MouseButtons)|
+|button|MOUSE_L &nbsp;&nbsp; 左ボタン<br>MOUSE_M &nbsp; 中ボタン<br>MOUSE_R &nbsp;&nbsp; 右ボタン<br>[(Appendix1を参照)](Appendix1-MouseButtons)|
 
 &nbsp;
 
