@@ -22,10 +22,10 @@
     * [[save_image]]
     * [[pixel]]
     * [pixel?](pixel-)
-    * [[save]]
     * [[translate]]
     * [[rotate]]
     * [[scale]]
+    * [[save]]
   * 状態参照系系メソッド
     * [[mouse_x]]
     * [[mouse_y]]
