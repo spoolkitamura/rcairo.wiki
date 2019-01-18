@@ -1,7 +1,7 @@
 
 1. Nyleモジュール内の描画系メソッド  
 
-|No|Methods|Description|Notes|
+||メソッド|概要|備考|
 |:--:|:--|:--|:--|
 |1|draw_line|直線の描画||
 |2|draw_rect|矩形の描画||
@@ -23,7 +23,7 @@
 
 2. Nyleモジュール内の状態参照系メソッド  
 
-|No|Methods|Description|Notes|
+||メソッド|概要|備考|
 |:--:|:--|:--|:--|
 |1|mouse_x|マウスポインタのx座標を取得||
 |2|mouse_y|マウスポインタのy座標を取得||
@@ -42,7 +42,7 @@
 
 3. Nyleモジュール内のその他メソッド  
 
-|No|Methods|Description|Notes|
+||メソッド|概要|備考|
 |:--:|:--|:--|:--|
 |1|cr|CairoContextの取得||
 |2|quit|プログラムの終了||
@@ -51,7 +51,7 @@
 
 4. Nyleモジュール内のクラス  
 
-|No|Classes|Description|Notes|
+||メソッド|概要|備考|
 |:--:|:--|:--|:--|
 |1|Nyle::Frame|フレームクラス|Nyle::Screen制御用|
 |2|Nyle::Screen|スクリーンクラス||
@@ -60,7 +60,7 @@
 
 5. Nyleモジュールから参照する環境変数  
 
-|No|Variables|Description|Notes|
+||メソッド|概要|備考|
 |:--:|:--|:--|:--|
 |1|NYLE_INTERVAL|画面描画の時間間隔|5～100 (milli seconds)||
 
