@@ -22,7 +22,7 @@ pixel(x, y)
 
 |内容|備考|
 |:--|:--|
-|色情報 (「#RRGGBBAA」形式の文字列)<br>[(Appendix3を参照)](Appendix3-Colors)|α値(末尾の'AA')は常に 'FF'|
+|色情報 (#RGB形式の文字列)<br>[(Appendix3を参照)](Appendix3-Colors)||
 
 &nbsp;
 
