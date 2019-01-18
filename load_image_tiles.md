@@ -1,17 +1,19 @@
 load_image_tiles
 ================
 
-画像ファイルの読み込み(m×n個のピースに分割)
+画像ファイルの読み込み (m×n個のピースに分割)
 --------------------------------------------
 
 指定された画像ファイルを読み込んで m×n個のピースに分割します
 
-load_image_tiles(filename, xcount, ycount, {options})
---------------------------------------------
+load_image_tiles(filename, m, n, {options})
+-------------------------------------------
 
 戻値
 
-  GdkPixbuf::Pixbufクラスのインスタンスを収録した２次元配列
+|内容|
+|:--|
+|GdkPixbuf::Pixbufクラスのインスタンスを収録した２次元配列|
 
 &nbsp;
 
@@ -19,9 +21,9 @@ load_image_tiles(filename, xcount, ycount, {options})
 
 |名前|説明|備考|
 |:--|:--|:--|
-|filename|画像ファイル名|対応フォーマット<br>png, jpg, gif, bmp|
-|xcount|横方向の分割数(m)||
-|ycount|縦方向の分割数(n)||
+|filename|画像ファイル名|対応フォーマット: png, jpg, gif, bmp|
+|m|横方向の分割数||
+|n|縦方向の分割数||
 
 &nbsp;
 

@@ -11,7 +11,9 @@ load_image(filename, {options})
 
 戻値
 
-  GdkPixbuf::Pixbufクラスのインスタンス
+|内容|
+|:--|
+|GdkPixbuf::Pixbufクラスのインスタンス|
 
 &nbsp;
 
@@ -19,7 +21,7 @@ load_image(filename, {options})
 
 |名前|説明|備考|
 |:--|:--|:--|
-|filename|画像ファイル名|対応フォーマット<br>png, jpg, gif, bmp|
+|filename|画像ファイル名|対応フォーマット: png, jpg, gif, bmp|
 
 &nbsp;
 

@@ -15,7 +15,7 @@ draw_image(x, y, image, {options})
 |:--|:--|
 |x|基点のx座標|
 |y|基点のy座標|
-|image|load_imageまたは load_image_tilesメソッドで返されたオブジェクト<br>(GdkPixbuf::Pixbufクラスのインスタンス)|
+|image|load_imageメソッドまたは<br>load_image_tilesメソッドで返されたオブジェクト<br>(GdkPixbuf::Pixbufクラスのインスタンス)|
 
 &nbsp;
 
