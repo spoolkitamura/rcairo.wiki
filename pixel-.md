@@ -21,9 +21,9 @@ pixel?(x, y, color)
 
 戻値
 
-|内容|備考|
-|:--|:--|
-|true &nbsp;&nbsp;&nbsp;&nbsp; 色情報が一致する<br>false &nbsp;&nbsp;&nbsp; 座標(x, y)の色が colorと同じではない|
+|内容|
+|:--|
+|true &nbsp;&nbsp;&nbsp;&nbsp; 色情報が一致する<br>false &nbsp;&nbsp;&nbsp; 色情報が一致しない|
 
 &nbsp;
 

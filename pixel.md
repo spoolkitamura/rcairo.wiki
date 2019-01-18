@@ -20,9 +20,9 @@ pixel(x, y)
 
 戻値
 
-|内容|備考|
-|:--|:--|
-|色情報 (#RGB形式の文字列)<br>[(Appendix3を参照)](Appendix3-Colors)||
+|内容|
+|:--|
+|色情報 (#RGB形式の文字列)<br>[(Appendix3を参照)](Appendix3-Colors)|
 
 &nbsp;
 
