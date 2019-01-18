@@ -9,14 +9,6 @@ load_image_tiles
 load_image_tiles(filename, m, n, {options})
 -------------------------------------------
 
-戻値
-
-|内容|
-|:--|
-|GdkPixbuf::Pixbufクラスのインスタンスを収録した２次元配列|
-
-&nbsp;
-
 引数
 
 |名前|説明|備考|
@@ -24,6 +16,14 @@ load_image_tiles(filename, m, n, {options})
 |filename|画像ファイル名|対応フォーマット: png, jpg, gif, bmp|
 |m|横方向の分割数||
 |n|縦方向の分割数||
+
+&nbsp;
+
+戻値
+
+|内容|
+|:--|
+|GdkPixbuf::Pixbufクラスのインスタンスを収録した２次元配列|
 
 &nbsp;
 

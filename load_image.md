@@ -9,19 +9,19 @@ load_image
 load_image(filename, {options})
 -------------------------------
 
-戻値
-
-|内容|
-|:--|
-|GdkPixbuf::Pixbufクラスのインスタンス|
-
-&nbsp;
-
 引数
 
 |名前|説明|備考|
 |:--|:--|:--|
 |filename|画像ファイル名|対応フォーマット: png, jpg, gif, bmp|
+
+&nbsp;
+
+戻値
+
+|内容|
+|:--|
+|GdkPixbuf::Pixbufクラスのインスタンス|
 
 &nbsp;
 
