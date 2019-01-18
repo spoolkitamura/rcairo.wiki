@@ -26,7 +26,7 @@
     * [[rotate]]
     * [[scale]]
     * [[save]]
-  * 状態参照系系メソッド
+  * 状態参照系メソッド
     * [[mouse_x]]
     * [[mouse_y]]
     * [mouse_down?](mouse_down-)
