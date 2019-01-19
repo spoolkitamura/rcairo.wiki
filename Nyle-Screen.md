@@ -11,14 +11,6 @@ Nyle::Screen
 
 ---
 
-スーパークラス
-
-|名前|
-|:--|
-|Gtk::DrawingArea|
-
----
-
 コンストラクタ
 
 new(width, height, {options})
@@ -118,5 +110,13 @@ resume
 ------
 
 フレーム(Nyle::Frame)にスクリーンがセットされる際に実行されるメソッド
+
+---
+
+スーパークラス
+
+|名前|
+|:--|
+|Gtk::DrawingArea|
 
 &nbsp;
