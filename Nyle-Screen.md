@@ -4,7 +4,8 @@ Nyle::Screen
 スクリーンクラス
 ----------------
 
-描画用の画面を表すクラスです。
+描画用の画面を表すクラスです。  
+(&nbsp;&nbsp; Nyle::Screenは Gtk::DrawingAreaから派生したサブクラスです)
 
 Nyle::Screen
 ------------
@@ -118,5 +119,7 @@ resume
 |名前|
 |:--|
 |Gtk::DrawingArea|
+
+&nbsp;&nbsp; Nyle::Screenは Gtk::DrawingAreaから派生したサブクラスです。
 
 &nbsp;
