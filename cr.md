@@ -17,7 +17,7 @@ cr
 
 Nyleは CairoContextに関するメソッドのうち  
 最小限のものだけをラッピングしていますが、  
-CairoContextの機能をじかに使いたい場合には  
+CairoContextの機能を直接使いたい場合には  
 CairoContextを取得して必要な処理を記述してください。  
 
 なお、CairoContextの詳細については、  
