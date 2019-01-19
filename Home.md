@@ -1,14 +1,11 @@
-Welcome to the rcairo wiki!
-```html
-   // code for coloring これは<span style="color: red; ">赤文字</span>です
-```
+はじめに
+========
 
-|Color|Hex|Symbol|
-|:--:|:--:|:--|
-|![](https://placehold.it/36x16/ff0000/?text=+)|`#FF0000FF`|`:RED`|
-|![](https://placehold.it/36x16/00ff00/?text=+)|`#00FF00FF`|`:GREEN`|
-|![](https://placehold.it/36x16/0000ff/?text=+)|`#0000FFFF`|`:BLUE`|
-|![](https://placehold.it/36x16/ff0000/?text=+)|#FF0000FF|:RED|
-|![](https://placehold.it/36x16/00ff00/?text=+)|#00FF00FF|:GREEN|
-|![](https://placehold.it/36x16/0000ff/?text=+)|#0000FFFF|:BLUE|
+Nyleは Ruby/GTK3と rcairoをベースに作成された簡単なグラフィックフレームワークです。  
+
+&nbsp;
+
+Rubyでグラフィックを用いたアプリケーションやゲームなどを手軽に作れるように  
+既存の諸々のグラフィックライブラリの仕様や Processingといった他言語の  
+ライブラリ構成などを参考にして設計しました。  
 
