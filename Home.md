@@ -3,9 +3,11 @@
 
 Nyleは、Ruby/GTK3と rcairoをベースに作成された簡単なグラフィックフレームワークです。  
 
+![](images/home1.png)
+![](images/home2.png)
+
 Rubyでグラフィックを用いたアプリケーションやゲームなどを手軽に作れるように  
 既存の諸々のグラフィックライブラリの仕様や構成などを参考にして設計しました。  
 
-![](images/home1.png)
-![](images/home2.png)
+&nbsp;
 
