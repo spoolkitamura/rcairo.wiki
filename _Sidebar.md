@@ -1,8 +1,8 @@
 [![][logo]](.)
 * 概要
-  * [■インストール方法](Installation)
-  * [■使い方](Usage)
-  * [■動作環境](Environment)
+  * [インストール方法](Installation)
+  * [使い方](Usage)
+  * [動作環境](Environment)
 * コーディングスタイル
   * [■基本的なプログラミング]()
   * [■複数画面の切替え]()
