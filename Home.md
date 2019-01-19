@@ -9,6 +9,7 @@ Nyleは、Ruby/GTK3と rcairoをベースに作成されたグラフィックフ
 ---
 
 ![](images/home1.png)
+
 ![](images/home2.png)
 
 ---
