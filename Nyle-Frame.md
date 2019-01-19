@@ -5,7 +5,7 @@ Nyle::Frame
 --------------
 
 スクリーン(Nyle::Screen)を制御するためのウィンドウを表すクラスです。  
-(&nbsp;&nbsp; Nyle::Frameは Gtk::Windowから派生したサブクラスです)
+(Nyle::Frameは Gtk::Windowから派生したサブクラスです)
 
 Nyle::Frame
 ------------
@@ -21,8 +21,8 @@ new(width, height, {options})
 
 |名前|説明|有効値|デフォルト値|
 |:--|:--|:--|:--|
-|width|スクリーンの幅||640|
-|height|スクリーンの高さ||480|
+|width|フレームの幅||640|
+|height|フレームの高さ||480|
 
 &nbsp;
 
@@ -30,96 +30,65 @@ new(width, height, {options})
 
 |名前|説明|有効値|デフォルト値|
 |:--|:--|:--|:--|
-|bgcolor|スクリーンの背景色|#RGBA形式の文字列または色を表すシンボル<br>[(Appendix3を参照)](Appendix3-Colors)|:WHITE|
-|trace|スクリーンの描画軌跡属性|true &nbsp;&nbsp;&nbsp; 描画軌跡あり<br>false  &nbsp;&nbsp; 描画軌跡なし|false|
+|title|フレームの表示タイトル||'Nyle'|
 
 &nbsp;
 
 使用例
 
 ~~~ruby
-# デフォルトサイズ(640x480)のスクリーンを生成します。
-screen = Nyle::Screen.new
+# デフォルトサイズ(640x480)のフレームを生成します。
+Nyle::Frame.new
 ~~~
 
 ~~~ruby
-# 400x300のサイズのスクリーンを生成します。
-screen = Nyle::Screen.new(400, 300)
+# 400x300のサイズのフレームを生成します。
+Nyle::Frame.new(400, 300)
 ~~~
 
 ~~~ruby
-# 400x300のサイズで背景色が黒のスクリーンを生成します。
-screen = Nyle::Screen.new(400, 300, {bgcolor: :BLACK})
+# 400x300のサイズで表示タイトルが 'Sample'のフレームを生成します。
+Nyle::Frame.new(400, 300, {title: 'Sample'})
 ~~~
 
 ~~~ruby
-# 400x300のサイズで描画軌跡のあるスクリーンを生成します。
-screen = Nyle::Screen.new(400, 300, {trace: true})
-~~~
-
-~~~ruby
-# デフォルトサイズ(640x480)で背景色が黒く描画軌跡のあるスクリーンを生成します。
-screen = Nyle::Screen.new({bgcolor: :BLACK, trace: true})
+# デフォルトサイズ(640x480)で表示タイトルが 'Sample'のフレームを生成します。
+frame = Nyle::Frame.new({title: 'Sample'})
 ~~~
 
 ---
 
 インスタンスメソッド
 
-show_all(title)
+set_screen(screen)
 ---------------
 
-フレーム(Nyle::Frame)を生成してスクリーンを表示します。
+フレームに表示させるスクリーン(Nyle::Screen)をセットします。
 
 引数
 
 |名前|説明|有効値|デフォルト値|
 |:--|:--|:--|:--|
-|title|フレーム(Nyle::Frame)の表示タイトル||'Nyle'|
+|screen|スクリーン(Nyle::Screen)クラスおよびそのサブクラスのインスタンス|||
 
 &nbsp;
 
 使用例
 
 ~~~ruby
-# 'Nyle Application'というタイトルのフレーム(Nyle::Frame)にスクリーンを表示します。
-scree.show_all('Nyle Application')
+# screen1というスクリーン(Nyle::Screen)をフレームにセットします。
+frame.set_scree(screen1)
 ~~~
 
 ---
 
 抽象メソッド
 
-下記の各メソッドは、Nyle::Screenを継承したサブクラス内で処理を実装するためのものです。
-
-draw
-----
-
-フレーム(Nyle::Frame)から定期的に呼び出される描画用メソッド
+下記の各メソッドは、Nyle::Frameを継承したサブクラス内で処理を実装するためのものです。
 
 update
 ------
 
 フレーム(Nyle::Frame)から定期的に呼び出される更新用メソッド
-
-suspend
--------
-
-フレーム(Nyle::Frame)からスクリーンが外される際に実行されるメソッド
-
-resume
-------
-
-フレーム(Nyle::Frame)にスクリーンがセットされる際に実行されるメソッド
-
----
-
-スーパークラス
-
-|名前|
-|:--|
-|Gtk::Window|
-
-&nbsp;&nbsp; Nyle::Frameは Gtk::Windowから派生したサブクラスです。
 
 &nbsp;

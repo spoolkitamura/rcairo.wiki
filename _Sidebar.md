@@ -43,8 +43,8 @@
     * [[cr]]
     * [[quit]]
   * クラス
-    * [Nyle::Frame](Nyle-Frame)
     * [Nyle::Screen](Nyle-Screen)
+    * [Nyle::Frame](Nyle-Frame)
   * 環境変数
     * [[NYLE_INTERVAL]]
 * 補足資料(Appendix)

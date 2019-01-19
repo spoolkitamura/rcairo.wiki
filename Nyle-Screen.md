@@ -5,7 +5,7 @@ Nyle::Screen
 ----------------
 
 描画用の画面を表すクラスです。  
-(&nbsp;&nbsp; Nyle::Screenは Gtk::DrawingAreaから派生したサブクラスです)
+(Nyle::Screenは Gtk::DrawingAreaから派生したサブクラスです)
 
 Nyle::Screen
 ------------
@@ -82,7 +82,7 @@ show_all(title)
 使用例
 
 ~~~ruby
-# 'Nyle Application'というタイトルのフレーム(Nyle::Frame)にスクリーンを表示します。
+# 'Nyle Application'というタイトルのフレーム(Nyle::Frame)を生成してスクリーンを表示します。
 scree.show_all('Nyle Application')
 ~~~
 
@@ -111,15 +111,5 @@ resume
 ------
 
 フレーム(Nyle::Frame)にスクリーンがセットされる際に実行されるメソッド
-
----
-
-スーパークラス
-
-|名前|
-|:--|
-|Gtk::DrawingArea|
-
-&nbsp;&nbsp; Nyle::Screenは Gtk::DrawingAreaから派生したサブクラスです。
 
 &nbsp;
