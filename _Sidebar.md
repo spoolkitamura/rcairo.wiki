@@ -51,13 +51,13 @@
   * [マウスボタン定義](Appendix1-MouseButtons)
   * [キー定義](Appendix2-Keycodes)
   * [カラー定義](Appendix3-Colors)
+* ■ヒント集
+  * [1]()
 * ■チュートリアル
   * [1]()
   * [2]()
   * [3]()
   * [4]()
-* ■ヒント集
-  * [1]()
 
 
 [logo]: images/nyle_logo.png
