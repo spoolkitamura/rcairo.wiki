@@ -7,8 +7,11 @@ Nyleは、Ruby/GTK3と rcairoをベースに作成されたグラフィックフ
 既存の諸々のグラフィックライブラリの仕様や構成などを参考にして設計されています。  
 
 ---
+画面例
 
 ![](images/home1.png)
+
+画像提供: (c)2016 NISHIDA Ryota - [http://dev.eyln.com](http://dev.eyln.com) (zlib License)
 
 ![](images/home2.png)
 
