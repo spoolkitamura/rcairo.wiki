@@ -11,7 +11,9 @@ Nyleは、Ruby/GTK3と rcairoをベースに作成されたグラフィックフ
 
 ![](images/home1.png)
 
-画像提供: (c)2016 NISHIDA Ryota - [http://dev.eyln.com](http://dev.eyln.com) (zlib License)
+&nbsp;&nbsp;&nbsp; 画像提供: (c)2016 NISHIDA Ryota - [http://dev.eyln.com](http://dev.eyln.com) (zlib License)
+
+&nbsp;
 
 ![](images/home2.png)
 
