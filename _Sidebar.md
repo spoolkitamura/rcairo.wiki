@@ -26,6 +26,8 @@
     * [[scale]]
     * [[save]]
   * 状態参照系メソッド
+    * [[screen_width]]
+    * [[screen_height]]
     * [[mouse_x]]
     * [[mouse_y]]
     * [mouse_down?](mouse_down-)
@@ -36,8 +38,8 @@
     * [key_release?](key_release-)
     * [mask_control?](mask_control-)
     * [mask_shift?](mask_shift-)
-    * [[screen_width]]
-    * [[screen_height]]
+    * [[cursor_x]]
+    * [[cursor_y]]
   * その他メソッド
     * [[cr]]
     * [[quit]]
