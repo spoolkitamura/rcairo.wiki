@@ -23,7 +23,7 @@ draw_image(x, y, image, {options})
 
 |名前|説明|有効値|デフォルト値|
 |:--|:--|:--|:--|
-|pos|基点のポジション|:corner &nbsp;&nbsp;&nbsp; imageの左上<br>:center &nbsp;&nbsp;&nbsp; imageの中心|:corner|
+|pos|基点のポジション|:CORNER &nbsp;&nbsp;&nbsp; imageの左上<br>:CENTER &nbsp;&nbsp;&nbsp; imageの中心|:CORNER|
 
 &nbsp;
 
