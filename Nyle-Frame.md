@@ -60,7 +60,7 @@ frame = Nyle::Frame.new({title: 'Sample'})
 
 インスタンスメソッド
 
-set_screen(screen)
+set_current(screen)
 ---------------
 
 フレームに表示させるスクリーン(Nyle::Screen)をセットします。
@@ -77,7 +77,21 @@ set_screen(screen)
 
 ~~~ruby
 # screen1というスクリーン(Nyle::Screen)をフレームにセットします。
-frame.set_scree(screen1)
+frame.set_current(screen1)
+~~~
+
+close
+-----
+
+フレームを閉じて終了させます。
+
+&nbsp;
+
+使用例
+
+~~~ruby
+# frame(Nyle::Frame)を閉じます。
+frame.close
 ~~~
 
 ---
