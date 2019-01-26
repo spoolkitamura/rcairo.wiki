@@ -60,10 +60,10 @@ require 'nyle'
 class Screen < Nyle::Screen
   def initialize
     super
-    @image = Nyle.load_image("./img.jpg", {cx: 200, cy: 100, cw: 320, ch: 240})
+    @image = Nyle.load_image("./img.jpg", {cx: 200, cy: 100, cw: 320, ch: 240})   # 変更(オプション)
   end
   def draw
-    Nyle.draw_image(20, 20, @image)
+    Nyle.draw_image(20, 20, @image)   # 変更(表示位置)
   end
 end
 
@@ -89,7 +89,7 @@ require 'nyle'
 class Screen < Nyle::Screen
   def initialize
     super
-    @image = Nyle.load_image("./img.jpg", {sx: 0.5, sy: 0.5})
+    @image = Nyle.load_image("./img.jpg", {sx: 0.5, sy: 0.5})   # 変更(オプション)
   end
   def draw
     Nyle.draw_image(20, 20, @image)
@@ -119,14 +119,14 @@ require 'nyle'
 class Screen < Nyle::Screen
   def initialize
     super
-    @image = Nyle.load_image_tiles("./img.jpg", 4, 3, {sx: 0.5, sy: 0.5})
+    @image = Nyle.load_image_tiles("./img.jpg", 4, 3, {sx: 0.5, sy: 0.5})  # 変更
   end
   def draw
-    3.times do |y|
-      4.times do |x|
-        Nyle.draw_image(20 + x * 100, 20 + y * 100, @image[x][y])
-      end
-    end
+    3.times do |y|                                                  # 変更
+      4.times do |x|                                                # 変更
+        Nyle.draw_image(20 + x * 100, 20 + y * 100, @image[x][y])   # 変更
+      end                                                           # 変更
+    end                                                             # 変更
   end
 end
 
@@ -150,7 +150,9 @@ Gtk.main
 
 Nyleでの画像ファイルの扱いについて記載しました。  
 
-提供されるメソッドなどの詳細は[API一覧](API-Summary)を参照してください。  
+提供されるメソッドなどの詳細は[API一覧](API-Summary)および  
+リンク先の各メソッドの説明を参照してください。  
+
 また、[ヒント集]()や[サンプルプログラム紹介]()なども参考にしてください。
 
 &nbsp;
