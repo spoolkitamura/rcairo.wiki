@@ -84,6 +84,8 @@ frame.set_current(screen1)
 &nbsp;
 
 
+インスタンスメソッド
+
 close
 -----
 
