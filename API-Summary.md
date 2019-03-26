@@ -47,7 +47,11 @@
 ||メソッド|概要|備考|
 |:--:|:--|:--|:--|
 |1|[cr](cr)|CairoContextの取得||
-|2|[quit](quit)|Nyleアプリケーションの終了||
+|2|[running_time](running_time)|経過時間の取得||
+|3|[create_screen](create_screen)|スクリーンオブジェクトの生成||
+|4|[create_frame](create_frame)|フレームオブジェクトの生成||
+|5|[main](main)|Nyleアプリケーションの開始||
+|6|[quit](quit)|Nyleアプリケーションの終了||
 
 ---
 
