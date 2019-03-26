@@ -52,6 +52,7 @@
     * [[cursor_y]]
   * その他メソッド
     * [[cr]]
+    * [[main]]
     * [[quit]]
   * クラス
     * [Nyle::Screen](Nyle-Screen)
