@@ -36,8 +36,8 @@
     * [[scale]]
     * [[save]]
   * 状態参照系メソッド
-    * [[screen_width]]
-    * [[screen_height]]
+    * [screen_width / w](screen_width)
+    * [screen_height / h](screen_height)
     * [[mouse_x]]
     * [[mouse_y]]
     * [mouse_down?](mouse_down-)
