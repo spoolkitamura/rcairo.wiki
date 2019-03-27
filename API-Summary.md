@@ -14,10 +14,11 @@
 |9|[save_image](save_image)|画像ファイルへの保存||
 |10|[pixel](pixel)|指定座標の色情報を取得||
 |11|[pixel?](pixel-)|指定座標の色判定||
-|12|[translate](translate)|座標系の移動||
-|13|[rotate](rotate)|座標系の回転||
-|14|[scale](scale)|座標系の拡大/縮小||
-|15|[save](save)|現在の座標系の状態を保持||
+|12|[clear](clear)|描画内容のクリア||
+|13|[translate](translate)|座標系の移動||
+|14|[rotate](rotate)|座標系の回転||
+|15|[scale](scale)|座標系の拡大/縮小||
+|16|[save](save)|現在の座標系の状態を保持||
 
 ---
 

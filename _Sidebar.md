@@ -31,6 +31,7 @@
     * [[save_image]]
     * [[pixel]]
     * [pixel?](pixel-)
+    * [[clear]]
     * [[translate]]
     * [[rotate]]
     * [[scale]]
