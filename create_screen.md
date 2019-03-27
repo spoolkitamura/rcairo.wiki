@@ -1,10 +1,10 @@
 create_screen
 =============
 
-Nyle::Screenクラスのインスタンを生成
+Nyle::Screenクラスのインスタンスを生成
 ------------------------------------
 
-Nyle::Screenクラスのインスタンを生成します。
+Nyle::Screenクラスのインスタンスを生成します。
 
 create_screen(*args)
 --------------------
@@ -13,7 +13,7 @@ create_screen(*args)
 
 |名前|説明|備考|
 |:--|:--|:--|
-|*args|Nyle::Screenクラスの initializeに渡される任意の引数|詳細については<br>Nyle::Screen[Nyle-Screen]の説明を参照してください|
+|*args|Nyle::Screenクラスの initializeメソッドに渡される任意の引数|詳細については<br>[Nyle::Screen](Nyle-Screen)の説明を参照してください|
 
 &nbsp;
 
