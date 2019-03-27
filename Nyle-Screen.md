@@ -86,7 +86,7 @@ show_all({options})
 # 'Nyle Application'というタイトルで
 # 画面描画の時間間隔が 30ミリ秒のフレーム(Nyle::Frame)を生成して
 # スクリーンを表示します。
-scree.show_all({title: 'Nyle Application', interval: 30})
+screen.show_all({title: 'Nyle Application', interval: 30})
 ~~~
 
 &nbsp;
@@ -105,13 +105,13 @@ start(*args)
 下記の２つの構文は同じ意味になります。
 
 ~~~ruby
-scree.setup
+screen.setup
 screen.show_all(title: 'Nyle Application')
 Nyle.main
 ~~~
 
 ~~~ruby
-scree.start(title: 'Nyle Application')
+screen.start(title: 'Nyle Application')
 ~~~
 
 オプション
@@ -129,7 +129,7 @@ scree.start(title: 'Nyle Application')
 # 'Nyle Application'というタイトルで
 # 画面描画の時間間隔が 30ミリ秒のフレーム(Nyle::Frame)を生成して
 # Nyleアプリケーションを開始します。
-scree.start({title: 'Nyle Application', interval: 30})
+screen.start({title: 'Nyle Application', interval: 30})
 ~~~
 
 ---
