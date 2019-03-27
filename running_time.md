@@ -20,7 +20,7 @@ running_time
 使用例
 
 ~~~ruby
-# Nyleアプリケーションの開始からの経過時間(ミリ秒)が rtに代入されます。
+# Nyleアプリケーションの開始からの経過時間(ミリ秒)を rtに代入します。
 rt = Nyle.running_time
 ~~~
 
