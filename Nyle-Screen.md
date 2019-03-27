@@ -76,7 +76,7 @@ show_all({options})
 |名前|説明|有効値|デフォルト値|
 |:--|:--|:--|:--|
 |title|フレーム(Nyle::Frame)の表示タイトル||'Nyle'|
-|interval|フレーム(Nyle::Frame)の表示タイトル|画面描画の時間間隔(ミリ秒)|15<br>([NYLE_INTERVAL](NYLE_INTERVAL)の説明も参照してください)|
+|interval||画面描画の時間間隔(ミリ秒)|5～1000|15<br>([NYLE_INTERVAL](NYLE_INTERVAL)の説明も参照してください)|
 
 &nbsp;
 
