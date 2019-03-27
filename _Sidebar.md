@@ -52,6 +52,9 @@
     * [[cursor_y]]
   * その他メソッド
     * [[cr]]
+    * [[running_time]]
+    * [[create_screen]]
+    * [[create_frame]]
     * [[main]]
     * [[quit]]
   * クラス
