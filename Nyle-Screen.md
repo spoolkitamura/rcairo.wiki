@@ -66,8 +66,31 @@ screen = Nyle::Screen.new({bgcolor: :BLACK, trace: true})
 
 インスタンスメソッド
 
-show_all(title)
+show_all({options})
 ---------------
+
+フレーム(Nyle::Frame)を生成してスクリーンを表示します。
+
+オプション
+
+|名前|説明|有効値|デフォルト値|
+|:--|:--|:--|:--|
+|title|フレーム(Nyle::Frame)の表示タイトル||'Nyle'|
+|interval|フレーム(Nyle::Frame)の表示タイトル|画面描画の時間間隔(ミリ秒)|15<br>[NYLE_INTERVAL](NYLE_INTERVAL)の説明も参照してください|
+
+&nbsp;
+
+使用例
+
+~~~ruby
+# 'Nyle Application'というタイトルのフレーム(Nyle::Frame)を生成してスクリーンを表示します。
+scree.show_all('Nyle Application')
+~~~
+
+&nbsp;
+
+start(*args)
+------------
 
 フレーム(Nyle::Frame)を生成してスクリーンを表示します。
 
@@ -75,7 +98,7 @@ show_all(title)
 
 |名前|説明|有効値|デフォルト値|
 |:--|:--|:--|:--|
-|title|フレーム(Nyle::Frame)の表示タイトル||'Nyle'|
+|*start|スクリーン(Nyle::Screen)の `show_all`に渡される任意の引数|||
 
 &nbsp;
 
@@ -91,6 +114,11 @@ scree.show_all('Nyle Application')
 抽象メソッド
 
 下記の各メソッドは、Nyle::Screenを継承したサブクラス内で処理を実装するためのものです。
+
+setup
+-----
+
+スクリーン(Nyle::Screen)の startメソッドから呼び出される初期設定用メソッド
 
 draw
 ----
