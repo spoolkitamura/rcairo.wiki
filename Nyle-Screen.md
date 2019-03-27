@@ -83,8 +83,10 @@ show_all({options})
 使用例
 
 ~~~ruby
-# 'Nyle Application'というタイトルのフレーム(Nyle::Frame)を生成してスクリーンを表示します。
-scree.show_all('Nyle Application')
+# 'Nyle Application'というタイトルで
+# 画面描画の時間間隔が 30ミリ秒のフレーム(Nyle::Frame)を生成して
+# スクリーンを表示します。
+scree.show_all({title: 'Nyle Application', interval: 30})
 ~~~
 
 &nbsp;
@@ -92,9 +94,27 @@ scree.show_all('Nyle Application')
 start(*args)
 ------------
 
-フレーム(Nyle::Frame)を生成してスクリーンを表示します。
+スクリーン(Nyle::Screen)の初期設定から Nyleアプリケーションの開始まで  
+下記の一連の処理をまとめておこないます。
 
-引数
+- Nyle::Screen#setupメソッドの実行
+- Nyle::Screen#show_allの実行
+- Nyle.mainの実行
+
+単一のスクリーン(Nyle::Screen)のみで構成されるような<br>単純な Nyleアプリケーションを開始させるための糖衣構文です。  
+下記の２つの構文は同じ意味になります。
+
+~~~ruby
+scree.setup
+screen.show_all(title: 'Nyle Application')
+Nyle.main
+~~~
+
+~~~ruby
+scree.start(title: 'Nyle Application')
+~~~
+
+オプション
 
 |名前|説明|有効値|デフォルト値|
 |:--|:--|:--|:--|
@@ -105,8 +125,11 @@ start(*args)
 使用例
 
 ~~~ruby
-# 'Nyle Application'というタイトルのフレーム(Nyle::Frame)を生成してスクリーンを表示します。
-scree.show_all('Nyle Application')
+# スクリーン(Nyle::Screen)の初期設定をおこない、
+# 'Nyle Application'というタイトルで
+# 画面描画の時間間隔が 30ミリ秒のフレーム(Nyle::Frame)を生成して
+# Nyleアプリケーションを開始します。
+scree.start({title: 'Nyle Application', interval: 30})
 ~~~
 
 ---
