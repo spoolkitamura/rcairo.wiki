@@ -30,8 +30,8 @@ new(width, height, {options})
 
 |名前|説明|有効値|デフォルト値|
 |:--|:--|:--|:--|
-|bgcolor|スクリーンの背景色|「#RRGGBB」の16進形式の文字列コードまたは色を表すシンボル<br>[(Appendix3を参照)](Appendix3-Colors)|:WHITE|
-|trace|スクリーンの描画軌跡属性|true &nbsp;&nbsp;&nbsp; 描画軌跡あり<br>false  &nbsp;&nbsp; 描画軌跡なし|false|
+|bgcolor|スクリーンの<br>背景色|「#RRGGBB」の16進形式の文字列コードまたは色を表すシンボル<br>[(Appendix3を参照)](Appendix3-Colors)|:WHITE|
+|trace|スクリーンの<br>描画軌跡属性|true &nbsp;&nbsp;&nbsp; 描画軌跡あり<br>false  &nbsp;&nbsp; 描画軌跡なし|false|
 
 &nbsp;
 
@@ -71,12 +71,12 @@ show_all({options})
 
 フレーム(Nyle::Frame)を生成してスクリーンを表示します。
 
-オプション
+オプション({options})
 
 |名前|説明|有効値|デフォルト値|
 |:--|:--|:--|:--|
-|title|フレーム(Nyle::Frame)の表示タイトル||'Nyle'|
-|interval|画面描画の時間間隔(ミリ秒)|5～1000|15<br>([NYLE_INTERVAL](NYLE_INTERVAL)の説明も参照してください)|
+|title|フレーム(Nyle::Frame)の<br>表示タイトル||'Nyle'|
+|interval|画面描画の時間間隔<br>(ミリ秒)|5～1000|15<br>([NYLE_INTERVAL](NYLE_INTERVAL)の説明も参照してください)|
 
 &nbsp;
 
@@ -86,6 +86,7 @@ show_all({options})
 # 'Nyle Application'というタイトルで
 # 画面描画の時間間隔が 30ミリ秒のフレーム(Nyle::Frame)を生成して
 # スクリーンを表示します。
+
 screen.show_all({title: 'Nyle Application', interval: 30})
 ~~~
 
@@ -114,11 +115,11 @@ Nyle.main
 screen.start(title: 'Nyle Application')
 ~~~
 
-オプション
+オプション({options})
 
 |名前|説明|有効値|デフォルト値|
 |:--|:--|:--|:--|
-|*start|スクリーン(Nyle::Screen)の `show_all`に渡される任意の引数|||
+|*start|スクリーン(Nyle::Screen)の<br>`show_all`に渡される任意の引数|||
 
 &nbsp;
 
@@ -129,6 +130,7 @@ screen.start(title: 'Nyle Application')
 # 'Nyle Application'というタイトルで
 # 画面描画の時間間隔が 30ミリ秒のフレーム(Nyle::Frame)を生成して
 # Nyleアプリケーションを開始します。
+
 screen.start({title: 'Nyle Application', interval: 30})
 ~~~
 
