@@ -13,7 +13,7 @@ create_frame(*args)
 
 |名前|説明|備考|
 |:--|:--|:--|
-|*args|Nyle::Frameクラスの initializeメソッドに渡される任意の引数|詳細については<br>[Nyle::Frame](Nyle-Frame)の説明を参照してください|
+|*args|Nyle::Frameクラスの newメソッドに渡される任意の引数|詳細については<br>[Nyle::Frame](Nyle-Frame)の説明を参照してください|
 
 &nbsp;
 
