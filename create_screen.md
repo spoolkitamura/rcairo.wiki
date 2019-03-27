@@ -28,7 +28,7 @@ create_screen(*args)
 使用例
 
 ~~~ruby
-# 240x240のサイズの Nyle::Screenクラスのインスタンスを生成し、screenに代入します。
+# 240x240のサイズのスクリーンを生成し、screenに代入します。
 # (screen = Nyle::Screen.new(240, 240) と同じ挙動です)
 screen = Nyle.create_screen(240, 240)
 ~~~
