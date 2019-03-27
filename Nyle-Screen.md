@@ -115,7 +115,7 @@ Nyle.main
 screen.start(title: 'Nyle Application')
 ~~~
 
-オプション({options})
+引数
 
 |名前|説明|有効値|デフォルト値|
 |:--|:--|:--|:--|
