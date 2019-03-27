@@ -30,7 +30,7 @@ new(width, height, {options})
 
 |名前|説明|有効値|デフォルト値|
 |:--|:--|:--|:--|
-|bgcolor|スクリーンの<br>背景色|「#RRGGBB」の16進形式の文字列コードまたは色を表すシンボル<br>[(Appendix3を参照)](Appendix3-Colors)|:WHITE|
+|bgcolor|スクリーンの<br>背景色|「#RRGGBB」の16進形式の文字列コード<br>または色を表すシンボル<br>[(Appendix3を参照)](Appendix3-Colors)|:WHITE|
 |trace|スクリーンの<br>描画軌跡属性|true &nbsp;&nbsp;&nbsp; 描画軌跡あり<br>false  &nbsp;&nbsp; 描画軌跡なし|false|
 
 &nbsp;
