@@ -3,7 +3,7 @@
 
 ### 0.7.1 (2019/03/30)
 #### 新機能
-* 追加: `Nyle.clear` method
+* 追加: `[Nyle.clear](clear)` method
 * 追加: `Nyle.running_time` method
 * 追加: `Nyle.main` method
 * 追加: `Nyle.create_screen` method
@@ -15,13 +15,13 @@
 * 修正: `draw_shape` method about `cap` option
 
 #### サンプルプログラム関連
-* 追加: `pause.rb`
-* 追加: `random_walk_trace_fadeout.rb`
-* 追加: `rotation.rb`
-* 追加: `double_pendulum.rb`
-* 修正: `color_chart.rb`
-* 修正: `random_walk.rb`
-* 修正: `random_walk_trace.rb`
+* 追加: `basic/pause.rb`
+* 追加: `basic/random_walk_trace_fadeout.rb`
+* 追加: `basic/rotation.rb`
+* 追加: `application/double_pendulum.rb`
+* 修正: `basic/color_chart.rb`
+* 修正: `basic/random_walk.rb`
+* 修正: `basic/random_walk_trace.rb`
 * 修正: use `Nyle.main` method
 
 ---
@@ -35,7 +35,7 @@
 * 修正: `nyle.gemspec`
 
 #### サンプルプログラム関連
-* 修正: `draw_text.rb`
+* 修正: `basic/draw_text.rb`
 * その他(諸々)
 
 ---
