@@ -89,14 +89,14 @@ frame.set_current(screen1)
 close
 -----
 
-フレームを閉じて終了させます。
+フレームを閉じて Nyleアプリケーションを終了します。
 
 &nbsp;
 
 使用例
 
 ~~~ruby
-# frame(Nyle::Frame)を閉じます。
+# frame(Nyle::Frame)を閉じて Nyleアプリケーションを終了します。
 frame.close
 ~~~
 
