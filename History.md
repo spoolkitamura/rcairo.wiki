@@ -9,6 +9,8 @@
 * 追加: [`Nyle.create_screen`](create_screen) method
 * 追加: [`Nyle.create_frame`](create_frame) method
 * 追加: [`Nyle::Screen#start`](Nyle-Screen#startargs) method
+* 拡張: set alias `w` to [`screen_width`](screen_width)
+* 拡張: set alias `h` to [`screen_height`](screen_height)
 * 拡張: [`Nyle::Screen#show_all`](Nyle-Screen#show_alloptions) method to be able to specify the interval time
 
 #### 不具合修正など
