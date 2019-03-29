@@ -161,6 +161,16 @@ draw_textƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚È‘®«‚Å•¶š‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚
 
 ---
 
+### [rotation.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/basic/rotation.rb)
+
+Œo‰ßŠÔ‚É‚æ‚é§Œä‚ÌƒTƒ“ƒvƒ‹‚Å‚·B  
+‰ñ“]‚·‚é‚R‚Â‚Ì—Ö‚Ì‡”Ô‚ªˆê’èŠÔ(‚R•b)‚²‚Æ‚É“ü‚ê‘Ö‚í‚è‚Ü‚·B  
+
+![](images/b_rotation.png)
+
+
+---
+
 &nbsp; &nbsp; &nbsp;
 
 ## Application
