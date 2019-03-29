@@ -24,6 +24,7 @@
 * 修正: `random_walk_trace.rb`
 * 修正: use `Nyle.main` method
 
+---
 
 ### 0.7.0 (2019/02/09)
 #### 新機能
@@ -37,6 +38,7 @@
 * 修正: `draw_text.rb`
 * その他(諸々)
 
+---
 
 ### 0.6.1 (2019/01/27)
 #### 新機能
@@ -59,6 +61,7 @@
 * 追加: prepare `launcher.rb` to run samples
 * その他(諸々)
 
+---
 
 ### 0.6.0 (2018/12/01)
 #### 新機能
@@ -83,6 +86,7 @@
 * 追加: `nyle_pixel.rb`
 * 追加: `nyle_sugar.rb`
 
+---
 
 ### 0.5.2 (2018/11/11)
 #### 新機能
@@ -92,6 +96,7 @@
 * 追加: `Nyle::Scneen#suspend` method and `Nyle::Scneen#resume` method
 * 修正: give `?` letter to method which returns true ot false
 
+---
 
 ### 0.4.0 (2018/11/04)
 #### 新機能
@@ -106,6 +111,7 @@
 #### サンプルプログラム関連
 * 修正: calling `Nyle.load_image` method at `initialize`
 
+---
 
 ### 0.3.0 (2018/11/02)
 #### 不具合修正など
@@ -117,14 +123,17 @@
 * 追加: `Nyle.os` (for internal)
 * 削除: `NYLE_SCALE` environment variable
 
+---
 
 ### 0.2.0 (2018/11/01)
 * 不具合対応
 
+---
 
 ### 0.1.0 (2018/10/28)
 * 内部評価
 
+---
 
 ### 0.0.1 (2018/09/16)
 * 試作
