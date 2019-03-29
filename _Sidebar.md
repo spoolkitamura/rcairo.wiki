@@ -5,6 +5,8 @@
   * [使い方](Usage)
   * [動作環境](Environment)
 * [サンプルプログラム紹介](Samples)
+  * [Basic](Samples#basic)
+  * [Application](Samples#application)
 * チュートリアル
   * [基本的なコーディング](Tutorial-A)
   * [画像ファイルの扱い](Tutorial-B)

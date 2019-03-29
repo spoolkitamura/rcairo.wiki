@@ -1,6 +1,8 @@
 サンプルプログラム紹介
 ======================
 
+## 実行方法
+
 下記で紹介する各サンプルプログラムはすべて[https://github.com/spoolkitamura/nyle/tree/master/samples](https://github.com/spoolkitamura/nyle/tree/master/samples)に置かれています。  
 Gemのインストール先にも同じものが含まれていますので、実際に試してみてください。  
 
