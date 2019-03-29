@@ -92,7 +92,7 @@
 #### 新機能
 * 対応: release as RubyGems
 * 追加: [`Nyle.draw_shape`](draw_shape) method
-* 追加: [`Nyle::Scneen#suspend`](Nyle-Screen#suspend) method and [`Nyle::Scneen#resume`](Nyle-Scneen#resume) method
+* 追加: [`Nyle::Screen#suspend`](Nyle-Screen#suspend) method and [`Nyle::Screen#resume`](Nyle-Scneen#resume) method
 * 拡張: add `a`(alpha value) option in `Nyle.draw_*`
 * 修正: give `?` letter to method which returns true ot false
 
