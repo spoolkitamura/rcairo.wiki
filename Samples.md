@@ -139,6 +139,16 @@ draw_textƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚È‘®«‚Å•¶š‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚
 
 ---
 
+### [pause.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/basic/pause.rb)
+
+Œo‰ßŠÔ‚É‚æ‚é§Œä‚Æ‰æ–ÊƒNƒŠƒA‚ÌƒTƒ“ƒvƒ‹‚Å‚·B  
+ƒ‰ƒ“ƒ_ƒ€‚È‰~‚ğ‚Q•bŠÔ˜A‘±‚Å•`‰æ‚µ‚½‚ ‚ÆA‚Q•bŠÔ’â~‚µ‚Ä‚©‚ç‰æ–Ê‚ğƒNƒŠƒA‚µ‚Ü‚·B
+(ˆÈ~A‚±‚Ì“®ì‚ğŒJ‚è•Ô‚µ‚Ü‚·)
+
+![](images/b_pause.png)
+
+---
+
 ### [random_walk.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/basic/random_walk.rb)
 ### [random_walk_trace.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/basic/random_walk_trace.rb)
 ### [random_walk_trace_fadeout.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/basic/random_walk_trace_fadeout.rb)
@@ -167,7 +177,6 @@ draw_textƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚È‘®«‚Å•¶š‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚
 ‰ñ“]‚·‚é‚R‚Â‚Ì—Ö‚Ì‡”Ô‚ªˆê’èŠÔ(‚R•b)‚²‚Æ‚É“ü‚ê‘Ö‚í‚è‚Ü‚·B  
 
 ![](images/b_rotation.png)
-
 
 ---
 
