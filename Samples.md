@@ -28,6 +28,7 @@ ruby launcher.rb
 ### [color_chart.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/basic/color_chart.rb)
 
 Nyle‚ÅF–¼Ì‚ª’è‹`‚³‚ê‚Ä‚¢‚é‚à‚Ì‚Ìˆê——‚Å‚·B  
+
 ƒ}ƒEƒXƒNƒŠƒbƒN‚Ü‚½‚ÍƒJ[ƒ\ƒ‹ƒL[‚Åƒy[ƒW‘—‚è‚ª‚Å‚«‚Ü‚·B  
 (F–¼Ì‚Ì’è‹`‚Í[ƒJƒ‰[’è‹`](Appendix3-Colors)‚ğQÆ)
 
@@ -36,6 +37,8 @@ Nyle‚ÅF–¼Ì‚ª’è‹`‚³‚ê‚Ä‚¢‚é‚à‚Ì‚Ìˆê——‚Å‚·B
 ---
 
 ### [color_pixel.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/basic/color_pixel.rb)
+
+‰æ–Êã‚ÌF”»’èˆ—‚ÌƒTƒ“ƒvƒ‹‚Å‚·B  
 
 ƒ}ƒEƒXƒ|ƒCƒ“ƒ^‚ÌˆÊ’u‚ÌƒsƒNƒZƒ‹‚É‚Â‚¢‚Ä  
 F‚Ìî•ñ‚ğu#RRGGBBv‚Ì16iŒ`®‚Å•\¦‚µ‚Ü‚·B  
@@ -47,6 +50,7 @@ Nyle‚ÅF–¼Ì‚ª’è‹`‚³‚ê‚Ä‚¢‚é‚à‚Ì‚Ìˆê——‚Å‚·B
 ### [draw_circle.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/basic/draw_circle.rb)
 
 ‰~‚ª•`‰æ‚³‚ê‚Ü‚·B  
+
 draw_circleƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚È‰~‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚Ü‚·B  
 (draw_circleƒƒ\ƒbƒh‚ÌÚ×‚Í[[draw_circle]]‚ğQÆ)  
 
@@ -57,6 +61,7 @@ draw_circleƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚È‰~‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚Ü‚·B
 ### [draw_line.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/basic/draw_line.rb)
 
 ’¼ü‚ª•`‰æ‚³‚ê‚Ü‚·B  
+
 draw_lineƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚È’¼ü‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚Ü‚·B  
 (draw_lineƒƒ\ƒbƒh‚ÌÚ×‚Í[[draw_line]]‚ğQÆ)  
 
@@ -67,6 +72,7 @@ draw_lineƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚È’¼ü‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚Ü‚·B
 ### [draw_rect.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/basic/draw_rect.rb)
 
 ‹éŒ`‚ª•`‰æ‚³‚ê‚Ü‚·B  
+
 draw_rectƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚ÈƒN‹éŒ`‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚Ü‚·B  
 (draw_rectƒƒ\ƒbƒh‚ÌÚ×‚Í[[draw_rect]]‚ğQÆ)  
 
@@ -77,6 +83,7 @@ draw_rectƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚ÈƒN‹éŒ`‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚Ü‚·
 ### [draw_shape.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/basic/draw_shape.rb)
 
 ”CˆÓ‚ÌŒ`‚Ì}Œ`‚ª•`‰æ‚³‚ê‚Ü‚·B  
+
 draw_shapeƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚ÈŒ`‚Ì}Œ`‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚Ü‚·B  
 (draw_shapeƒƒ\ƒbƒh‚ÌÚ×‚Í[[draw_shape]]‚ğQÆ)  
 
@@ -87,6 +94,7 @@ draw_shapeƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚ÈŒ`‚Ì}Œ`‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚Ü
 ### [draw_text.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/basic/draw_text.rb)  
 
 •¶š—ñ‚ª•\¦‚³‚ê‚Ü‚·B  
+
 draw_textƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚È‘®«‚Å•¶š‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚Ü‚·B  
 (draw_textƒƒ\ƒbƒh‚ÌÚ×‚Í[[draw_text]]‚ğQÆ)  
 
@@ -97,6 +105,7 @@ draw_textƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚È‘®«‚Å•¶š‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚
 ### [image_click.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/basic/image_click.rb)
 
 ‰æ‘œ‚Æƒ}ƒEƒXƒNƒŠƒbƒN‚ÌƒTƒ“ƒvƒ‹‚Å‚·B 
+
 ƒ‚ƒOƒ‰‚Ì‰æ‘œ‚ğƒNƒŠƒbƒN‚·‚é‚ÆAƒ‚ƒOƒ‰‚ª•Ê‚ÌêŠ‚É•\¦‚³‚ê‚Ü‚·B  
 
 ![](images/b_image_click.png)
@@ -106,6 +115,7 @@ draw_textƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚È‘®«‚Å•¶š‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚
 ### [image_rotate.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/basic/image_rotate.rb)
 
 ‰æ‘œ‚Æ‚»‚Ì‰ñ“]‚ÌƒTƒ“ƒvƒ‹‚Å‚·B  
+
 ƒ}ƒEƒXƒNƒŠƒbƒN‚Ü‚½‚ÍƒJ[ƒ\ƒ‹ƒL[‚ğ‰Ÿ‚·‚½‚Ñ‚ÉAƒƒj‚ª 90“x‚¸‚Â‰ñ“]‚µ‚Ü‚·B  
   * ¶ƒNƒŠƒbƒN‚Ü‚½‚Í¶ƒJ[ƒ\ƒ‹ ... Œv‰ñ‚è  
   * ‰EƒNƒŠƒbƒN‚Ü‚½‚Í‰EƒJ[ƒ\ƒ‹ ... ”¼Œv‰ñ‚è  
@@ -119,6 +129,7 @@ draw_textƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚È‘®«‚Å•¶š‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚
 ### [image_rpg.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/basic/image_rpg.rb)
 
 ‰æ‘œ‚Ì•ªŠ„‚ÌƒTƒ“ƒvƒ‹‚Å‚·B  
+
 ”wŒi‰æ‘œ‚ÍAŒ³‚Ì‰æ‘œ‚É‰Á‚¦‚Ä¶‰E‚»‚ê‚¼‚ê”¼•ª‚Æ  
 ‰E‰º‚S•ª‚Ì‚P‚Ì•”•ª‚ğ’Šo‚µ‚½‚à‚Ì‚ğ“¯‚É•\¦‚³‚¹‚Ä‚¢‚Ü‚·B  
 
@@ -133,6 +144,7 @@ draw_textƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚È‘®«‚Å•¶š‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚
 ### [keyboard.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/basic/keyboard.rb)
 
 ƒL[‰Ÿ‰º‚ÌƒTƒ“ƒvƒ‹‚Å‚·B  
+
 ”CˆÓ‚ÌƒL[‚ğ‰Ÿ‚·‚ÆAŠY“–‚·‚éƒL[‚Ì–¼‘O‚ª‰æ–Ê‚É•\¦‚³‚ê‚Ü‚·B  
 
 ![](images/b_keyboard.png)
@@ -142,6 +154,7 @@ draw_textƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚È‘®«‚Å•¶š‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚
 ### [pause.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/basic/pause.rb)
 
 Œo‰ßŠÔ‚É‚æ‚é§Œä‚Æ‰æ–ÊƒNƒŠƒA‚ÌƒTƒ“ƒvƒ‹‚Å‚·B  
+
 ƒ‰ƒ“ƒ_ƒ€‚È‰~‚ğ‚Q•bŠÔ˜A‘±‚Å•`‰æ‚µ‚½‚ ‚ÆA‚Q•bŠÔ’â~‚µ‚Ä‚©‚ç‰æ–Ê‚ğƒNƒŠƒA‚µ‚Ü‚·B  
 (ˆÈ~A‚±‚Ì“®ì‚ğŒJ‚è•Ô‚µ‚Ü‚·)
 
@@ -174,6 +187,7 @@ draw_textƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚È‘®«‚Å•¶š‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚
 ### [rotation.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/basic/rotation.rb)
 
 Œo‰ßŠÔ‚É‚æ‚é§Œä‚ÌƒTƒ“ƒvƒ‹‚Å‚·B  
+
 ‰ñ“]‚·‚é‚R‚Â‚Ì—Ö‚Ì‡”Ô‚ªˆê’èŠÔ(‚R•b)‚²‚Æ‚É“ü‚ê‘Ö‚í‚è‚Ü‚·B  
 
 ![](images/b_rotation.png)
@@ -187,6 +201,7 @@ draw_textƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚È‘®«‚Å•¶š‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚
 ### [block.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/application/block.rb)
 
 ƒuƒƒbƒN•ö‚µ‚Ì‰æ–Ê‚ğƒCƒ[ƒW‚µ‚½ƒTƒ“ƒvƒ‹‚Å‚·B    
+
 ƒ}ƒEƒX‚ÌˆÊ’u‚É‰‚¶‚ÄAƒpƒhƒ‹‚ª¶‰E‚É“®‚«‚Ü‚·‚Ì‚Å  
 ƒ{[ƒ‹‚ğ—‚Æ‚³‚È‚¢‚æ‚¤‚É’µ‚Ë•Ô‚µ‚Ä‚­‚¾‚³‚¢B  
 
@@ -209,6 +224,7 @@ draw_textƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚È‘®«‚Å•¶š‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚
 ### [falling.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/application/falling.rb)
 
 —‚¿‚à‚ÌŒnƒQ[ƒ€‚ÌƒTƒ“ƒvƒ‹‚Å‚·B  
+
 ¶‰E‚ÌƒJ[ƒ\ƒ‹ƒL[‚Åƒpƒ“ƒ_‚ğ“®‚©‚µ‚ÄAã‚©‚ç—‚¿‚Ä‚­‚é‰Ê•¨‚ğƒQƒbƒg‚µ‚Ä‚­‚¾‚³‚¢B  
 “¾“_‚ª 100“_‚É‚È‚é‚ÆƒNƒŠƒAA•Ší‚É“–‚½‚é‚ÆƒQ[ƒ€ƒI[ƒo[‚Å‚·B  
 
@@ -227,6 +243,19 @@ draw_textƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚È‘®«‚Å•¶š‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚
 –ØX‚Ì—¬‚ê‚Ä‚¢‚­—lq‚ª•Ï‚í‚è‚Ü‚·B  
 
 ![](images/a_flight.png)
+
+---
+
+### [pendulum.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/application/pendulum.rb)
+
+“ñdU‚èq‚ÌƒVƒ~ƒ…ƒŒ[ƒVƒ‡ƒ“‚ÌƒTƒ“ƒvƒ‹‚Å‚·B  
+
+‰æ–Ê¶‘¤‚ÌƒXƒ‰ƒCƒ_[‚É‚æ‚Á‚ÄA‚Q‚Â‚ÌU‚èq‚Ì‚»‚ê‚¼‚ê‚Ì’·‚³‚Æd‚³‚ğ•Ï‚¦‚é‚±‚Æ‚ª‚Å‚«‚Ü‚·B  
+‚Ü‚½A“¯‚¶‚­ƒXƒsƒ“ƒ{ƒ^ƒ“‚É‚æ‚Á‚Äd—Í‰Á‘¬“x‚Ì’l‚ğ•Ï‚¦‚é‚±‚Æ‚ª‚Å‚«‚Ü‚·B
+
+’l‚ª•ÏX‚³‚ê‚é‚Æ“ñdU‚èq‚Ìƒ‚ƒfƒ‹‚É‚»‚Ì“à—e‚ª‚·‚®‚É”½‰f‚³‚êAU‚èq‚Ì‹““®‚ª‘¦À‚É•Ï‰»‚µ‚Ü‚·B  
+
+![](images/a_pendulum.png)
 
 ---
 
