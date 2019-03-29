@@ -3,7 +3,7 @@
 
 ### 0.7.1 (2019/03/30)
 #### 新機能
-* 追加: `[Nyle.clear](clear)` method
+* 追加: [`Nyle.clear`](clear) method
 * 追加: `Nyle.running_time` method
 * 追加: `Nyle.main` method
 * 追加: `Nyle.create_screen` method
