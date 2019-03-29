@@ -146,12 +146,17 @@ draw_textƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚È‘®«‚Å•¶š‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚
 
 ![](images/b_random_walk.png)  
 
-ªurandom_walk.rbv‚ÍÂ‚¢¬‚³‚ÈŠÛ‚ªƒ‰ƒ“ƒ_ƒ€‚É“®‚«‰ñ‚è‚Ü‚·B  
+ªurandom_walk.rbv‚Í‰©F‚¢¬‚³‚ÈŠÛ‚ªƒ‰ƒ“ƒ_ƒ€‚É“®‚«‰ñ‚è‚Ü‚·B  
 
 ![](images/b_random_walk_trace.png)
 
 ªurandom_walk_trace.rbv‚à“¯—l‚Ì“®‚«‚ğ‚µ‚Ü‚·‚ªA  
 &nbsp; &nbsp; “®‚¢‚½‹OÕ‚ª‰æ–Ê‚Éc‚é‚æ‚¤‚É‚È‚Á‚Ä‚¢‚Ü‚·B  
+
+![](images/b_random_walk_trace_fadeout.png)
+
+ªurandom_walk_trace_fadeout.rbv‚à“¯—l‚Ì“®‚«‚ğ‚µ‚Ü‚·‚ªA  
+&nbsp; &nbsp; “®‚¢‚½‹OÕ‚ªƒtƒF[ƒhƒAƒEƒg‚·‚é‚æ‚¤‚É‚È‚Á‚Ä‚¢‚Ü‚·B  
 
 ---
 

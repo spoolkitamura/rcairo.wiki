@@ -54,10 +54,10 @@
   * その他メソッド
     * [[cr]]
     * [[running_time]]
-    * [[create_screen]]
-    * [[create_frame]]
     * [[main]]
     * [[quit]]
+    * [[create_screen]]
+    * [[create_frame]]
   * クラス
     * [Nyle::Screen](Nyle-Screen)
     * [Nyle::Frame](Nyle-Frame)
