@@ -4,18 +4,18 @@
 ### 0.7.1 (2019/03/30)
 #### 新機能
 * 追加: [`Nyle.clear`](clear) method
-* 追加: `Nyle.running_time` method
-* 追加: `Nyle.main` method
-* 追加: `Nyle.create_screen` method
-* 追加: `Nyle.create_frame` method
-* 追加: `Nyle::Screen#start` method
-* 拡張: `Nyle::Screen#show_all` method to be able to specify the interval time
+* 追加: [`Nyle.running_time`](running_time) method
+* 追加: [`Nyle.main`](main) method
+* 追加: [`Nyle.create_screen`](create_screen) method
+* 追加: [`Nyle.create_frame`](create_frame) method
+* 追加: [`Nyle::Screen#start`](Nyle-Screen) method
+* 拡張: [`Nyle::Screen#show_all`](Nyle-Screen) method to be able to specify the interval time
 
 #### 不具合修正など
 * 修正: `draw_shape` method about `cap` option
 
 #### サンプルプログラム関連
-* 追加: `basic/pause.rb`
+* 追加: [`basic/pause.rb`](Samples#pauserb)
 * 追加: `basic/random_walk_trace_fadeout.rb`
 * 追加: `basic/rotation.rb`
 * 追加: `application/double_pendulum.rb`
