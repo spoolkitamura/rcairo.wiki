@@ -1,129 +1,131 @@
+履歴
+====
+
 ### 0.7.1 (2019/03/30)
-#### New features
-* add `Nyle.clear` method
-* add `Nyle.running_time` method
-* add `Nyle.main` method
-* add `Nyle.create_screen` method
-* add `Nyle.create_frame` method
-* add `Nyle::Screen#start` method
-* change `Nyle::Screen#show_all` method to be able to specify the interval time
+#### 新機能
+* 追加: `Nyle.clear` method
+* 追加: `Nyle.running_time` method
+* 追加: `Nyle.main` method
+* 追加: `Nyle.create_screen` method
+* 追加: `Nyle.create_frame` method
+* 追加: `Nyle::Screen#start` method
+* 拡張: `Nyle::Screen#show_all` method to be able to specify the interval time
 
-#### Bug fixes, etc.
-* adjust `draw_shape` method about `cap` option
+#### 不具合修正など
+* 修正: `draw_shape` method about `cap` option
 
-#### Samples
-* add `pause.rb`
-* add `random_walk_trace_fadeout.rb`
-* add `rotation.rb`
-* add `double_pendulum.rb`
-* modify `color_chart.rb`
-* modify `random_walk.rb`
-* modify `random_walk_trace.rb`
-* apply `Nyle.main` method
+#### サンプルプログラム関連
+* 追加: `pause.rb`
+* 追加: `random_walk_trace_fadeout.rb`
+* 追加: `rotation.rb`
+* 追加: `double_pendulum.rb`
+* 修正: `color_chart.rb`
+* 修正: `random_walk.rb`
+* 修正: `random_walk_trace.rb`
+* 修正: `Nyle.main` method
 
 
 ### 0.7.0 (2019/02/09)
-#### New features
-* enhance `draw_text` to be able to specify font attributes(font-name, italic, bold)
-* change implementation of `draw_text` to use `show_pango_layout` instead of `show_text`
+#### 新機能
+* 拡張: `draw_text` to be able to specify font attributes(font-name, italic, bold)
+* 修正: implementation of `draw_text` to use `show_pango_layout` instead of `show_text`
 
-#### Bug fixes, etc.
-* adjust `nyle.gemspec`
+#### 不具合修正など
+* 修正: `nyle.gemspec`
 
-#### Samples
-* revise `draw_text.rb`
-* ...and adjust other samples a little
+#### サンプルプログラム関連
+* 修正: `draw_text.rb`
+* その他(諸々)
 
 
 ### 0.6.1 (2019/01/27)
-#### New features
-* add `Nyle.cursor_x` method
-* add `Nyle.cursor_y` method
-* enhance `Nyle.draw_image` to be able to specify option `pos`
+#### 新機能
+* 追加: `Nyle.cursor_x` method
+* 追加: `Nyle.cursor_y` method
+* 拡張: `Nyle.draw_image` to be able to specify option `pos`
 
-#### Bug fixes, etc.
-* adjust `Nyle.pixel` and `Nyle.pixel?` to apply 'to_i'
-* change format of color code from #RRGGBBAA to #RRGGBB
-* change maxinum value of @NYLE_INTERVAL` to '1000'
-* change `Nyle.quit` to close `Nyle::Frame` instead of `Gtk.main_quit`
+#### 不具合修正など
+* 修正: `Nyle.pixel` and `Nyle.pixel?` to apply 'to_i'
+* 修正: format of color code from #RRGGBBAA to #RRGGBB
+* 修正: maxinum value of @NYLE_INTERVAL` to '1000'
+* 修正: `Nyle.quit` to close `Nyle::Frame` instead of `Gtk.main_quit`
 
-#### Reference manual
-* change PDF to WEB(wiki)
+#### リファレンスマニュアル関連
+* 改訂: change PDF to WEB(wiki)
 
-#### Samples
-* use `Nyle.cursor_x` and `Nyle.cursor_y`
-* use option `pos` of `Nyle.draw_image`
-* prepare `launcher.rb` to run samples
-* ...and revise a lot
+#### サンプルプログラム関連
+* 修正: use `Nyle.cursor_x` and `Nyle.cursor_y`
+* 修正: option `pos` of `Nyle.draw_image`
+* 追加: prepare `launcher.rb` to run samples
+* その他(諸々)
 
 
 ### 0.6.0 (2018/12/01)
-#### New features
-* add `Nyle.pixel` method
-* add `Nyle.pixel?` method
-* add `Nyle.save` method
-* enhance `Nyle::Frame#set_current` to use container widget of GTK3
+#### 新機能
+* 追加: `Nyle.pixel` method
+* 追加: `Nyle.pixel?` method
+* 追加: `Nyle.save` method
+* 拡張: `Nyle::Frame#set_current` to use container widget of GTK3
 
-#### Bug fixes, etc.
-* add defintion of key names
-* define constant of mouse buttons
-* move key/mouse state process to :draw signal handler in `Nyle::Screen`
+#### 不具合修正など
+* 追加: defintion of key names
+* 修正: define constant of mouse buttons
+* 修正: move key/mouse state process to :draw signal handler in `Nyle::Screen`
 
-#### Reference manual
-* revise
+#### リファレンスマニュアル関連
+* 全面改訂
 
-#### Samples
-* use `MOUSE_L` `MOUSE_R`
-* add `nyle_click.rb`
-* add `nyle_clock.rb`
-* add `nyle_flight.rb`
-* add `nyle_pixel.rb`
-* add `nyle_sugar.rb`
+#### サンプルプログラム関連
+* 修正: use `MOUSE_L` `MOUSE_R`
+* 追加: `nyle_click.rb`
+* 追加: `nyle_clock.rb`
+* 追加: `nyle_flight.rb`
+* 追加: `nyle_pixel.rb`
+* 追加: `nyle_sugar.rb`
 
 
 ### 0.5.2 (2018/11/11)
-#### New features
-* release as RubyGems
-* add `Nyle.draw_shape` method
-* add `a`(alpha value) option in `Nyle.draw_*`
-* add `Nyle::Scneen#suspend` method and `Nyle::Scneen#resume` method
-* give `?` letter to method which returns true ot false
+#### 新機能
+* 対応: release as RubyGems
+* 追加: `Nyle.draw_shape` method
+* 追加: `a`(alpha value) option in `Nyle.draw_*`
+* 追加: `Nyle::Scneen#suspend` method and `Nyle::Scneen#resume` method
+* 修正: give `?` letter to method which returns true ot false
 
 
 ### 0.4.0 (2018/11/04)
-#### New features
+#### 新機能
+* 追加: `Nyle.load_image_tiles` method
+* 追加: `Nyle.screen_width` method
+* 追加: `Nyle.screen_height` method
+* 追加: `cw` and `ch` option in `Nyle.load_image` method
 
-* add `Nyle.load_image_tiles` method
-* add `Nyle.screen_width` method
-* add `Nyle.screen_height` method
-* add `cw` and `ch` option in `Nyle.load_image` method
+#### 不具合修正など
+* 削除: `set_default_size` (using gtk3-3.3.0)
 
-#### Bug fixes, etc.
-* delete `set_default_size` (using gtk3-3.3.0)
-
-#### Samples
-* adjust calling `Nyle.load_image` method at `initialize`
+#### サンプルプログラム関連
+* 修正: calling `Nyle.load_image` method at `initialize`
 
 
 ### 0.3.0 (2018/11/02)
-#### Bug fixes, etc.
+#### 不具合修正など
 
-* change `_set_cr(widget.window.create_cairo_context)` to `_set_cr(cairo_context)`  
+* 変更: `_set_cr(widget.window.create_cairo_context)` to `_set_cr(cairo_context)`  
   (`Class Nyle::Screen` `signal_connect(:draw)`)
-* change `set_default_size` to `set_size_request` (except on Windows)  
+* 変更: `set_default_size` to `set_size_request` (except on Windows)  
   (`Class Nyle::frame` `initialize`)
-* add `Nyle.os` (for internal)
-* delete `NYLE_SCALE` environment variable
+* 追加: `Nyle.os` (for internal)
+* 削除: `NYLE_SCALE` environment variable
 
 
 ### 0.2.0 (2018/11/01)
-* Bug fixes, etc.
+* 不具合対応
 
 
 ### 0.1.0 (2018/10/28)
-* release
+* 内部評価
 
 
 ### 0.0.1 (2018/09/16)
-* trial release
+* 試作
 
