@@ -9,16 +9,16 @@
 * 追加: [`Nyle.create_screen`](create_screen) method
 * 追加: [`Nyle.create_frame`](create_frame) method
 * 追加: [`Nyle::Screen#start`](Nyle-Screen#startargs) method
-* 拡張: [`Nyle::Screen#show_all`](Nyle-Screen##show_alloptions) method to be able to specify the interval time
+* 拡張: [`Nyle::Screen#show_all`](Nyle-Screen#show_alloptions) method to be able to specify the interval time
 
 #### 不具合修正など
 * 修正: `draw_shape` method about `cap` option
 
 #### サンプルプログラム関連
 * 追加: [`basic/pause.rb`](Samples#pauserb)
-* 追加: [`basic/random_walk_trace_fadeout.rb`](Samples#random_walk_trace_fadeoutrb)
+* 追加: [`basic/random_walk_trace_fadeout.rb`](Samples#random_walkrb)
 * 追加: [`basic/rotation.rb`](Samples#rotationrb)
-* 追加: [`application/double_pendulum.rb`](Samples#double_pendulumrb)
+* 追加: [`application/pendulum.rb`](Samples#pendulumrb)
 * 修正: `basic/color_chart.rb`
 * 修正: `basic/random_walk.rb`
 * 修正: `basic/random_walk_trace.rb`
