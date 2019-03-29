@@ -22,7 +22,7 @@
 * 修正: `color_chart.rb`
 * 修正: `random_walk.rb`
 * 修正: `random_walk_trace.rb`
-* 修正: `Nyle.main` method
+* 修正: use `Nyle.main` method
 
 
 ### 0.7.0 (2019/02/09)
