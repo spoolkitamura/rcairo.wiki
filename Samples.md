@@ -141,6 +141,7 @@ draw_textƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚È‘®«‚Å•¶š‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚
 
 ### [random_walk.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/basic/random_walk.rb)
 ### [random_walk_trace.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/basic/random_walk_trace.rb)
+### [random_walk_trace_fadeout.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/basic/random_walk_trace_fadeout.rb)
 
 ‰æ–Ê‚Ì•`‰æ‹OÕ‚Ìˆá‚¢‚ÉŠÖ‚·‚éƒTƒ“ƒvƒ‹‚Å‚·B  
 
