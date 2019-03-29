@@ -20,8 +20,8 @@
   * [マウスやキーボードに関すること](Tips#%E3%83%9E%E3%82%A6%E3%82%B9%E3%82%84%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8)
   * 応用 ![](https://img.shields.io/badge/-%E6%BA%96%E5%82%99%E4%B8%AD-orange.svg)
   * [その他](Tips#%E3%81%9D%E3%81%AE%E4%BB%96)
+* [API一覧](API-Summary)
 * APIリファレンス
-  * [API一覧](API-Summary)
   * 描画系メソッド
     * [[draw_line]]
     * [[draw_rect]]
