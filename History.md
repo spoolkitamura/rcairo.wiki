@@ -28,7 +28,7 @@
 
 ### 0.7.0 (2019/02/09)
 #### 新機能
-* 拡張: `draw_text` to be able to specify font attributes(font-name, italic, bold)
+* 拡張: [`draw_text`](draw_text) to be able to specify font attributes(font-name, italic, bold)
 * 修正: implementation of `draw_text` to use `show_pango_layout` instead of `show_text`
 
 #### 不具合修正など
@@ -42,9 +42,9 @@
 
 ### 0.6.1 (2019/01/27)
 #### 新機能
-* 追加: `Nyle.cursor_x` method
-* 追加: `Nyle.cursor_y` method
-* 拡張: `Nyle.draw_image` to be able to specify option `pos`
+* 追加: [`Nyle.cursor_x`](cursor_x) method
+* 追加: [`Nyle.cursor_y`](cursor_y) method
+* 拡張: [`Nyle.draw_image`](draw_image) to be able to specify option `pos`
 
 #### 不具合修正など
 * 修正: `Nyle.pixel` and `Nyle.pixel?` to apply 'to_i'
@@ -92,8 +92,8 @@
 #### 新機能
 * 対応: release as RubyGems
 * 追加: `Nyle.draw_shape` method
-* 追加: `a`(alpha value) option in `Nyle.draw_*`
 * 追加: `Nyle::Scneen#suspend` method and `Nyle::Scneen#resume` method
+* 拡張: add `a`(alpha value) option in `Nyle.draw_*`
 * 修正: give `?` letter to method which returns true ot false
 
 ---
