@@ -4,6 +4,7 @@
   * [インストール方法](Installation)
   * [使い方](Usage)
   * [動作環境](Environment)
+  * [履歴](History)
 * サンプルプログラム紹介
   * [実行方法](Samples#%E5%AE%9F%E8%A1%8C%E6%96%B9%E6%B3%95)
   * [Basic](Samples#basic)
