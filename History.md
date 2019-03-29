@@ -68,7 +68,7 @@
 * 追加: [`Nyle.pixel`](pixel) method
 * 追加: [`Nyle.pixel?`](pixel-) method
 * 追加: [`Nyle.save`](save) method
-* 拡張: [`Nyle::Frame#set_current`](Nyle-Frame#set_current) to use container widget of GTK3
+* 拡張: [`Nyle::Frame#set_current`](Nyle-Frame#set_currentscreen) to use container widget of GTK3
 
 #### 不具合修正など
 * 追加: defintion of key names
@@ -92,7 +92,7 @@
 #### 新機能
 * 対応: release as RubyGems
 * 追加: [`Nyle.draw_shape`](draw_shape) method
-* 追加: [`Nyle::Scneen#suspend`](Nyle-Scneen#suspend) method and `Nyle::Scneen#resume` method
+* 追加: [`Nyle::Scneen#suspend`](Nyle-Screen#suspend) method and `Nyle::Scneen#resume` method
 * 拡張: add `a`(alpha value) option in `Nyle.draw_*`
 * 修正: give `?` letter to method which returns true ot false
 
