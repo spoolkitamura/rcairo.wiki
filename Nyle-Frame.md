@@ -38,41 +38,9 @@ Nyle::Frame.new
 Nyle::Frame.new(400, 300)
 ~~~
 
-~~~ruby
-# 400x300のサイズで表示タイトルが 'Sample'のフレームを生成します。
-Nyle::Frame.new(400, 300, {title: 'Sample'})
-~~~
-
-~~~ruby
-# デフォルトサイズ(640x480)で表示タイトルが 'Sample'のフレームを生成します。
-frame = Nyle::Frame.new({title: 'Sample'})
-~~~
-
 ---
 
 インスタンスメソッド
-
-set_current(screen)
----------------
-
-フレームに表示させるスクリーン(Nyle::Screen)をセットします。
-
-引数
-
-|名前|説明|有効値|デフォルト値|
-|:--|:--|:--|:--|
-|screen|スクリーン(Nyle::Screen)クラスおよびそのサブクラスのインスタンス|||
-
-&nbsp;
-
-使用例
-
-~~~ruby
-# screen1というスクリーン(Nyle::Screen)をフレームにセットします。
-frame.set_current(screen1)
-~~~
-
-&nbsp;
 
 show_all({options})
 ---------------
@@ -95,6 +63,28 @@ show_all({options})
 # 画面描画の時間間隔が 30ミリ秒のフレーム(Nyle::Frame)を表示します。
 
 frame.show_all({title: 'Nyle Application', interval: 30})
+~~~
+
+&nbsp;
+
+set_current(screen)
+---------------
+
+フレームに表示させるスクリーン(Nyle::Screen)をセットします。
+
+引数
+
+|名前|説明|有効値|デフォルト値|
+|:--|:--|:--|:--|
+|screen|スクリーン(Nyle::Screen)クラスおよびそのサブクラスのインスタンス|||
+
+&nbsp;
+
+使用例
+
+~~~ruby
+# screen1というスクリーン(Nyle::Screen)をフレームにセットします。
+frame.set_current(screen1)
 ~~~
 
 &nbsp;
