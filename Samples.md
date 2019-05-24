@@ -167,6 +167,7 @@ draw_textƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚È‘®«‚Å•¶š‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚
 ### [random_walk.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/basic/random_walk.rb)
 ### [random_walk_trace.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/basic/random_walk_trace.rb)
 ### [random_walk_trace_fadeout.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/basic/random_walk_trace_fadeout.rb)
+### [random_walk_trace_layer.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/basic/random_walk_trace_layer.rb)
 
 ‰æ–Ê‚Ì•`‰æ‹OÕ‚Ìˆá‚¢‚ÉŠÖ‚·‚éƒTƒ“ƒvƒ‹‚Å‚·B  
 
@@ -183,6 +184,11 @@ draw_textƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚È‘®«‚Å•¶š‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚
 
 ªurandom_walk_trace_fadeout.rbv‚à“¯—l‚Ì“®‚«‚ğ‚µ‚Ü‚·‚ªA  
 &nbsp; &nbsp; “®‚¢‚½‹OÕ‚ªƒtƒF[ƒhƒAƒEƒg‚·‚é‚æ‚¤‚É‚È‚Á‚Ä‚¢‚Ü‚·B  
+
+![](images/b_random_walk_trace_layer.png)
+
+ªurandom_walk_trace_layer.rbv‚ÍŠeƒŒƒCƒ„[‚É‚»‚ê‚¼‚ê‚Ì¬‚³‚¢ŠÛ‚ğ•\¦‚³‚¹A
+&nbsp; &nbsp; “®‚¢‚½‹OÕ‚ğ‚»‚ê‚¼‚êˆÙ‚È‚Á‚½ó‘Ô‚Å•\¦‚³‚¹‚Ä‚¢‚Ü‚·B
 
 ---
 
