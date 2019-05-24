@@ -187,7 +187,7 @@ draw_textƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚È‘®«‚Å•¶š‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚
 
 ![](images/b_random_walk_trace_layer.png)
 
-ªurandom_walk_trace_layer.rbv‚ÍŠeƒŒƒCƒ„[‚É‚»‚ê‚¼‚ê‚Ì¬‚³‚¢ŠÛ‚ğ•\¦‚³‚¹A
+ªurandom_walk_trace_layer.rbv‚ÍŠeƒŒƒCƒ„[‚ÉˆÙ‚È‚éF‚Ì¬‚³‚¢ŠÛ‚ğ•\¦‚³‚¹A  
 &nbsp; &nbsp; “®‚¢‚½‹OÕ‚ğ‚»‚ê‚¼‚êˆÙ‚È‚Á‚½ó‘Ô‚Å•\¦‚³‚¹‚Ä‚¢‚Ü‚·B
 
 ---
