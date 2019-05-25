@@ -267,6 +267,19 @@ draw_textƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚È‘®«‚Å•¶š‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚
 
 ---
 
+### [fourier_series.rb.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/application/fourier_series.rb.rb)
+
+ƒt[ƒŠƒG‹‰”‚ğ‰Â‹‰»‚µ‚½ƒTƒ“ƒvƒ‹‚Å‚·B  
+
+--‰æ–Ê¶‘¤‚ÌƒXƒ‰ƒCƒ_[‚É‚æ‚Á‚ÄA‚Q‚Â‚ÌU‚èq‚Ì‚»‚ê‚¼‚ê‚Ì’·‚³‚Æd‚³‚ğ•Ï‚¦‚é‚±‚Æ‚ª‚Å‚«‚Ü‚·B  
+--‚Ü‚½A“¯‚¶‚­ƒXƒsƒ“ƒ{ƒ^ƒ“‚É‚æ‚Á‚Äd—Í‰Á‘¬“x‚Ì’l‚ğ•Ï‚¦‚é‚±‚Æ‚ª‚Å‚«‚Ü‚·B
+--
+--’l‚ª•ÏX‚³‚ê‚é‚Æ“ñdU‚èq‚Ìƒ‚ƒfƒ‹‚É‚»‚Ì“à—e‚ª‚·‚®‚É”½‰f‚³‚êA‰æ–Êã‚Ì‹““®‚à•Ï‰»‚µ‚Ü‚·B  
+
+![](images/a_fourier.png)
+
+---
+
 ### [sketch.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/application/sketch.rb)
 
 ‚¨ŠG‚©‚«ƒ\ƒtƒg•—‚ÌƒTƒ“ƒvƒ‹‚Å‚·B  
