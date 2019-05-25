@@ -267,7 +267,7 @@ draw_textƒƒ\ƒbƒh‚ÌƒIƒvƒVƒ‡ƒ“w’è‚É‚æ‚Á‚ÄA‚³‚Ü‚´‚Ü‚È‘®«‚Å•¶š‚ğ•`‚­‚±‚Æ‚ª‚Å‚«‚
 
 ---
 
-### [fourier_series.rb.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/application/fourier_series.rb.rb)
+### [fourier_series.rb](https://github.com/spoolkitamura/nyle/tree/master/samples/application/fourier_series.rb)
 
 ƒt[ƒŠƒG‹‰”‚ğ‰Â‹‰»‚µ‚½ƒTƒ“ƒvƒ‹‚Å‚·B  
 
