@@ -10,6 +10,7 @@
 
 #### サンプルプログラム関連
 * 追加: [`basic/random_walk_trace_layer.rb`](Samples#random_walk_trace_layerrb)
+* 追加: [`application/fourier_series.rb`](Samples#fourier_seriesrb)
 * 修正: `application/pendulum.rb` (use Nyle.layer)
 
 ---
