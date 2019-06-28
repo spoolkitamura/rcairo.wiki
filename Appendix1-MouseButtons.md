@@ -1,6 +1,6 @@
 **Appendix1. マウスボタン定義**
 
-|シンボル|定数名|マウスボタン|定数値|
+|シンボル|マウスボタン|定数名|定数値|
 |:--|:--|:--|:--|
 |:L &nbsp;&nbsp;&nbsp; または<br>:MOUSE_L|左ボタン|MOUSE_L|1|
 |:M &nbsp;&nbsp;&nbsp; または<br>:MOUSE_M|中ボタン|MOUSE_M|2|
