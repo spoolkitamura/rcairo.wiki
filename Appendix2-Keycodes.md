@@ -2,21 +2,21 @@
 
 |シンボル|キー名称|定数名|定数値|
 |:--|:--|:--|:--|
-|:space|スペース|KEY_space|0x0020|
-|:BackSpace|バックスペース|KEY_BackSpace|0xff08|
-|:Tab|タブ|KEY_Tab|0xff09|
-|:Return|エンター(リターン)|KEY_Return|0xff0d|
-|:Escape|エスケープ|KEY_Escape|0xff1b|
-|:Left|左カーソル|KEY_Left|0xff51|
-|:Up|上カーソル|KEY_Up|0xff52|
-|:Right|右カーソル|KEY_Right|0xff53|
-|:Down|下カーソル|KEY_Down|0xff54|
-|:Page_Up|ページアップ|KEY_Page_Up|0xff55|
-|:Page_Down|ページダウン|KEY_Page_Down|0xff56|
-|:Insert|挿入|KEY_Insert|0xff63|
-|:Delete|削除|KEY_Delete|0xffff|
-|:Home|ホーム|KEY_Home|0xff50|
-|:End|エンド|KEY_End|0xff57|
+|:SPACE|スペース|KEY_space|0x0020|
+|:BACKSPACE|バックスペース|KEY_BackSpace|0xff08|
+|:TAB|タブ|KEY_Tab|0xff09|
+|:RETURN|エンター(リターン)|KEY_Return|0xff0d|
+|:ESCAPE|エスケープ|KEY_Escape|0xff1b|
+|:LEFT|左カーソル|KEY_Left|0xff51|
+|:UP|上カーソル|KEY_Up|0xff52|
+|:RIGHT|右カーソル|KEY_Right|0xff53|
+|:DOWN|下カーソル|KEY_Down|0xff54|
+|:PAGE_UP|ページアップ|KEY_Page_Up|0xff55|
+|:PAGE_DOWN|ページダウン|KEY_Page_Down|0xff56|
+|:INSERT|挿入|KEY_Insert|0xff63|
+|:DELETE|削除|KEY_Delete|0xffff|
+|:HOME|ホーム|KEY_Home|0xff50|
+|:END|エンド|KEY_End|0xff57|
 |:F1|F1|KEY_F1|0xffbe|
 |:F2|F2|KEY_F2|0xffbf|
 |:F3|F3|KEY_F3|0xffc0|
@@ -29,18 +29,18 @@
 |:F10|F10|KEY_F10|0xffc7|
 |:F11|F11|KEY_F11|0xffc8|
 |:F12|F12|KEY_F12|0xffc9|
-|:Shift|シフト|KEY_Shift_L または KEY_Shift_R|0xffe1 または 0xffe2|
-|:Shift_L|シフト(左)|KEY_Shift_L|0xffe1|
-|:Shift_R|シフト(右)|KEY_Shift_R|0xffe2|
-|:Control|コントロール|KEY_Control_L または KEY_Control_R|0xffe3 または 0xffe4|
-|:Control_L|コントロール(左)|KEY_Control_L|0xffe3|
-|:Control_R|コントロール(右)|KEY_Control_R|0xffe4|
-|:Meta|メタ|KEY_Meta_L または KEY_Meta_R|0xffe7 または 0xffe8|
-|:Meta_L|メタ(左)|KEY_Meta_L|0xffe7|
-|:Meta_R|メタ(右)|KEY_Meta_R|0xffe8|
-|:Alt|Alt|KEY_Alt_L または KEY_Alt_R|0xffe9 または 0xffea|
-|:Alt_L|Alt(左)|KEY_Alt_L|0xffe9|
-|:Alt_R|Alt(右)|KEY_Alt_R|0xffea|
+|:SHIFT|シフト|KEY_Shift_L または<br> KEY_Shift_R|0xffe1 または<br> 0xffe2|
+|:SHIFT_L|シフト(左)|KEY_Shift_L|0xffe1|
+|:SHIFT_R|シフト(右)|KEY_Shift_R|0xffe2|
+|:CONTROL|コントロール|KEY_Control_L または<br> KEY_Control_R|0xffe3 または<br> 0xffe4|
+|:CONTROL_L|コントロール(左)|KEY_Control_L|0xffe3|
+|:CONTROL_R|コントロール(右)|KEY_Control_R|0xffe4|
+|:META|メタ|KEY_Meta_L または<br> KEY_Meta_R|0xffe7 または<br> 0xffe8|
+|:META_L|メタ(左)|KEY_Meta_L|0xffe7|
+|:META_R|メタ(右)|KEY_Meta_R|0xffe8|
+|:ALT|Alt|KEY_Alt_L または<br> KEY_Alt_R|0xffe9 または<br> 0xffea|
+|:ALT_L|Alt(左)|KEY_Alt_L|0xffe9|
+|:ALT_R|Alt(右)|KEY_Alt_R|0xffea|
 |:_0|0|KEY_0|0x0030|
 |:_1|1|KEY_1|0x0031|
 |:_2|2|KEY_2|0x0032|
@@ -51,32 +51,32 @@
 |:_7|7|KEY_7|0x0037|
 |:_8|8|KEY_8|0x0038|
 |:_9|9|KEY_9|0x0039|
-|:A|A|KEY_A または KEY_a|0x0041 または 0x0061|
-|:B|B|KEY_B または KEY_b|0x0042 または 0x0062|
-|:C|C|KEY_C または KEY_c|0x0043 または 0x0063|
-|:D|D|KEY_D または KEY_d|0x0044 または 0x0064|
-|:E|E|KEY_E または KEY_e|0x0045 または 0x0065|
-|:F|F|KEY_F または KEY_f|0x0046 または 0x0066|
-|:G|G|KEY_G または KEY_g|0x0047 または 0x0067|
-|:H|H|KEY_H または KEY_h|0x0048 または 0x0068|
-|:I|I|KEY_I または KEY_i|0x0049 または 0x0069|
-|:J|J|KEY_J または KEY_j|0x004a または 0x006a|
-|:K|K|KEY_K または KEY_k|0x004b または 0x006b|
-|:L|L|KEY_L または KEY_l|0x004c または 0x006c|
-|:M|M|KEY_M または KEY_m|0x004d または 0x006d|
-|:N|N|KEY_N または KEY_n|0x004e または 0x006e|
-|:O|O|KEY_O または KEY_o|0x004f または 0x006f|
-|:P|P|KEY_P または KEY_p|0x0050 または 0x0070|
-|:Q|Q|KEY_Q または KEY_q|0x0051 または 0x0071|
-|:R|R|KEY_R または KEY_r|0x0052 または 0x0072|
-|:S|S|KEY_S または KEY_s|0x0053 または 0x0073|
-|:T|T|KEY_T または KEY_t|0x0054 または 0x0074|
-|:U|U|KEY_U または KEY_u|0x0055 または 0x0075|
-|:V|V|KEY_V または KEY_v|0x0056 または 0x0076|
-|:W|W|KEY_W または KEY_w|0x0057 または 0x0077|
-|:X|X|KEY_X または KEY_x|0x0058 または 0x0078|
-|:Y|Y|KEY_Y または KEY_y|0x0059 または 0x0079|
-|:Z|Z|KEY_Z または KEY_z|0x005a または 0x007a|
+|:A|A|KEY_A または<br> KEY_a|0x0041 または<br> 0x0061|
+|:B|B|KEY_B または<br> KEY_b|0x0042 または<br> 0x0062|
+|:C|C|KEY_C または<br> KEY_c|0x0043 または<br> 0x0063|
+|:D|D|KEY_D または<br> KEY_d|0x0044 または<br> 0x0064|
+|:E|E|KEY_E または<br> KEY_e|0x0045 または<br> 0x0065|
+|:F|F|KEY_F または<br> KEY_f|0x0046 または<br> 0x0066|
+|:G|G|KEY_G または<br> KEY_g|0x0047 または<br> 0x0067|
+|:H|H|KEY_H または<br> KEY_h|0x0048 または<br> 0x0068|
+|:I|I|KEY_I または<br> KEY_i|0x0049 または<br> 0x0069|
+|:J|J|KEY_J または<br> KEY_j|0x004a または<br> 0x006a|
+|:K|K|KEY_K または<br> KEY_k|0x004b または<br> 0x006b|
+|:L|L|KEY_L または<br> KEY_l|0x004c または<br> 0x006c|
+|:M|M|KEY_M または<br> KEY_m|0x004d または<br> 0x006d|
+|:N|N|KEY_N または<br> KEY_n|0x004e または<br> 0x006e|
+|:O|O|KEY_O または<br> KEY_o|0x004f または<br> 0x006f|
+|:P|P|KEY_P または<br> KEY_p|0x0050 または<br> 0x0070|
+|:Q|Q|KEY_Q または<br> KEY_q|0x0051 または<br> 0x0071|
+|:R|R|KEY_R または<br> KEY_r|0x0052 または<br> 0x0072|
+|:S|S|KEY_S または<br> KEY_s|0x0053 または<br> 0x0073|
+|:T|T|KEY_T または<br> KEY_t|0x0054 または<br> 0x0074|
+|:U|U|KEY_U または<br> KEY_u|0x0055 または<br> 0x0075|
+|:V|V|KEY_V または<br> KEY_v|0x0056 または<br> 0x0076|
+|:W|W|KEY_W または<br> KEY_w|0x0057 または<br> 0x0077|
+|:X|X|KEY_X または<br> KEY_x|0x0058 または<br> 0x0078|
+|:Y|Y|KEY_Y または<br> KEY_y|0x0059 または<br> 0x0079|
+|:Z|Z|KEY_Z または<br> KEY_z|0x005a または<br> 0x007a|
 
 
 
