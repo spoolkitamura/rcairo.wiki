@@ -30,17 +30,9 @@
 |:F11|F11|KEY_F11|0xffc8|
 |:F12|F12|KEY_F12|0xffc9|
 |:SHIFT|シフト|KEY_Shift_L &nbsp;&nbsp; or<br> KEY_Shift_R|0xffe1 &nbsp;&nbsp; or<br> 0xffe2|
-|:SHIFT_L|シフト(左)|KEY_Shift_L|0xffe1|
-|:SHIFT_R|シフト(右)|KEY_Shift_R|0xffe2|
 |:CONTROL|コントロール|KEY_Control_L &nbsp;&nbsp; or<br> KEY_Control_R|0xffe3 &nbsp;&nbsp; or<br> 0xffe4|
-|:CONTROL_L|コントロール(左)|KEY_Control_L|0xffe3|
-|:CONTROL_R|コントロール(右)|KEY_Control_R|0xffe4|
 |:META|メタ|KEY_Meta_L &nbsp;&nbsp; or<br> KEY_Meta_R|0xffe7 &nbsp;&nbsp; or<br> 0xffe8|
-|:META_L|メタ(左)|KEY_Meta_L|0xffe7|
-|:META_R|メタ(右)|KEY_Meta_R|0xffe8|
 |:ALT|Alt|KEY_Alt_L &nbsp;&nbsp; or<br> KEY_Alt_R|0xffe9 &nbsp;&nbsp; or<br> 0xffea|
-|:ALT_L|Alt(左)|KEY_Alt_L|0xffe9|
-|:ALT_R|Alt(右)|KEY_Alt_R|0xffea|
 |:_0|0|KEY_0|0x0030|
 |:_1|1|KEY_1|0x0031|
 |:_2|2|KEY_2|0x0032|
