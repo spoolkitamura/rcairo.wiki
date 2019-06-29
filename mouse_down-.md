@@ -30,19 +30,19 @@ mouse_down?(button)
 ~~~ruby
 # 左ボタンが押されていれば statusに trueが代入され、
 # 左ボタンが押されていなければ statusに falseが代入されます。
-status = Nyle.mouse_down?(MOUSE_L)
+status = Nyle.mouse_down?(:L)
 ~~~
 
 ~~~ruby
 # 中ボタンが押されていれば statusに trueが代入され、
 # 中ボタンが押されていなければ statusに falseが代入されます。
-status = Nyle.mouse_down?(MOUSE_M)
+status = Nyle.mouse_down?(:M)
 ~~~
 
 ~~~ruby
 # 右ボタンが押されていれば statusに trueが代入され、
 # 右ボタンが押されていなければ statusに falseが代入されます。
-status = Nyle.mouse_down?(MOUSE_R)
+status = Nyle.mouse_down?(:R)
 ~~~
 
 &nbsp;
