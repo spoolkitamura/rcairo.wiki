@@ -11,9 +11,9 @@ mouse_down?(button)
 
 引数
 
-|名前|説明|
-|:--|:--|
-|button|MOUSE_L &nbsp;&nbsp; 左ボタン<br>MOUSE_M &nbsp; 中ボタン<br>MOUSE_R &nbsp;&nbsp; 右ボタン<br>[(Appendix1を参照)](Appendix1-MouseButtons)|
+|名前|説明|備考|
+|:--|:--|:--|
+|button|ボタンを表すシンボル<br>:L または :MOUSE_L &nbsp;&nbsp; 左ボタン<br>:M または :MOUSE_M &nbsp; 中ボタン<br>:R または :MOUSE_R &nbsp;&nbsp; 右ボタン<br>[(Appendix1を参照)](Appendix1-MouseButtons)|(Appendix1](Appendix1-MouseButtons)の定数名または定数値での指定も有効です|
 
 &nbsp;
 
