@@ -52,8 +52,8 @@
     * [key_down?](key_down-)
     * [key_press?](key_press-)
     * [key_release?](key_release-)
-    * ~~[mask_control?](mask_control-)~~
-    * ~~[mask_shift?](mask_shift-)~~
+    * ~~[mask_control?](mask_control-)~~ ![](https://img.shields.io/badge/-%E9%9D%9E%E6%8E%A8%E5%A5%A8-888888.svg)
+    * ~~[mask_shift?](mask_shift-)~~ ![](https://img.shields.io/badge/-%E9%9D%9E%E6%8E%A8%E5%A5%A8-888888.svg)
     * [[cursor_x]]
     * [[cursor_y]]
     * [[running_time]]
